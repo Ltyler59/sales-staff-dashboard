@@ -14,7 +14,7 @@
     if (f || row.length) { row.push(f); rows.push(row); }
     const h = rows.shift(); return rows.filter(r => r.length === h.length).map(r => Object.fromEntries(h.map((k, i) => [k, r[i]]))); };
   /* where a unit is: main lot or overflow lot comes from the vehicle locator's lot map; a unit with no signal just says on the lot */
-  const where = (u) => u.st !== 'On lot' ? (u.stage === 'plant' ? 'Still being built' : 'On the way') : u.lot === 'Main lot' ? 'Main lot' : u.lot === 'Overflow lot' ? 'Overflow lot' : u.lot === 'Off the lots' ? 'Off the lots' : 'On the lot';
+  const where = (u) => u.st !== 'On lot' ? (u.stage === 'plant' ? 'Still being built' : 'On the way') : u.lot === 'Main lot' ? 'Main lot' : u.lot === 'Overflow lot' ? 'Overflow' : u.lot === 'Off the lots' ? 'Showroom' : 'On the lot';
   const money = (n) => n ? '$' + Number(n).toLocaleString('en-US') : '';
   const day = (d) => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
   const plural = (n, one, many) => n === 1 ? one : many;
@@ -185,18 +185,29 @@
     const box = $('compare'), units = U.filter(u => CMP.has(u.stock)); box.hidden = units.length < 2; box.replaceChildren(); if (units.length < 2) return;
     const head = el('div', 'build-head'); head.append(el('h2', '', 'Side by side'));
     const clear = el('button', 'link', 'Clear comparison'); clear.type = 'button'; clear.addEventListener('click', () => { CMP.clear(); drawLookup(); drawBuild(); drawCompare(); }); head.append(clear); box.append(head);
-    box.append(el('p', 'hint', 'Rows that differ are highlighted. Standard means Ford lists the package as standard on that trim; Added means it was ordered on top. Scarcity counts vehicles built exactly the same way at Ford dealers within 100 miles: 7 is the only one, 1 is very common.'));
+    box.append(el('p', 'hint', 'Rows that differ are highlighted. Standard means Ford lists the package as standard on that trim; Added means it was ordered on top. A standard package is left off when a package ordered on top replaces it. Scarcity counts vehicles built exactly the same way at Ford dealers within 100 miles: 7 is the only one, 1 is very common.'));
     const isAxle = (u, c) => { const i = info(u, c); return !!i && /axle/i.test(i.s || ''); }, isPkg = (i) => !!i && /package/i.test(i.gp || ''), isMech = (i) => !!i && /powertrain/i.test(i.gp || '');
     const drive = (u) => (bodyName(u.m, u.b).match(/\b(4x4|4x2|AWD|4WD|RWD|FWD)\b/i) || [''])[0].toUpperCase().replace('X', 'x');
-    const basics = [['Status', u => u.st === 'On lot' ? 'On the lot' : u.stage === 'plant' ? 'Still being built' : 'On the way'], ['Where it is parked', u => u.st !== 'On lot' ? (u.stage === 'plant' ? 'Not here yet: still at the plant' : 'Not here yet: in transit') : u.lot === 'Main lot' ? 'Main lot' + (u.area ? ': ' + u.area : '') : u.lot === 'Overflow lot' ? 'Overflow lot' : u.lot === 'Off the lots' ? 'Not on either lot right now' : 'No location signal'], ['MSRP', u => money(u.msrp)], ['How rare this build is', scarText], ['Year', u => u.y], ['Model', u => u.m], ['Body and trim', u => bodyName(u.m, u.b)], ['Equipment group', u => niceName(u, u.g, u.g)], ['Paint', u => u.p]];
+    const basics = [['Status', u => u.st === 'On lot' ? 'On the lot' : u.stage === 'plant' ? 'Still being built' : 'On the way'], ['Where it is parked', u => u.st !== 'On lot' ? (u.stage === 'plant' ? 'Not here yet: still at the plant' : 'Not here yet: in transit') : u.lot === 'Main lot' ? 'Main lot' : u.lot === 'Overflow lot' ? 'Overflow' : u.lot === 'Off the lots' ? 'Showroom' : 'No location signal'], ['MSRP', u => money(u.msrp)], ['How rare this build is', scarText], ['Year', u => u.y], ['Model', u => u.m], ['Body and trim', u => bodyName(u.m, u.b)], ['Equipment group', u => niceName(u, u.g, u.g)], ['Paint', u => u.p]];
     const mech = [['Engine', u => niceName(u, u.e, engName(u.m, u.e))], ['Horsepower', u => { const v = engFact(u, /(\d{3})\s*(?:hp|horsepower)\b/i); return v ? v + ' hp' : ''; }], ['Torque', u => { const v = engFact(u, /(\d{3,4})\s*lb\.?-ft/i); return v ? v + ' lb.-ft.' : ''; }], ['Drive', drive], ['Wheelbase', u => u.wb ? u.wb + ' in.' : ''],
       ['Axle', u => [...u.O].filter(c => isAxle(u, c)).map(c => niceName(u, c, optName(u.m, c))).join(', ')]];
     const codes = new Map(); for (const u of units) for (const c of u.O) { if (isAxle(u, c)) continue; const k = u.m + '|' + c; if (!codes.has(k)) codes.set(k, { m: u.m, c, u }); }
     const opts = [...codes.values()].map(o => { const i = info(o.u, o.c); return { name: niceName(o.u, o.c, optName(o.m, o.c)), vals: units.map(u => u.m === o.m && u.O.has(o.c) ? 'Added' : '—'), sec: isPkg(i) ? 'Packages' : isMech(i) ? 'Mechanical' : 'Options' }; }).sort((a, b) => a.name.localeCompare(b.name));
     /* packages Ford lists as standard on each unit's trim: they are on the vehicle but are not separate codes in the locator */
-    const stdOf = (u) => (D.std && D.std[[u.m, u.y, u.b].join('|')]) || [], stdNames = [...new Set(units.flatMap(stdOf))].filter(n => !opts.some(o => o.name === n)).sort();
-    for (const n of stdNames) opts.push({ name: n, vals: units.map(u => stdOf(u).includes(n) ? 'Standard' : '—'), sec: 'Packages' });
-    for (const o of opts) if (o.sec === 'Packages') o.vals = o.vals.map((v, k) => v === '—' && stdOf(units[k]).includes(o.name) ? 'Standard' : v);
+    const stdOf = (u) => (D.std && D.std[[u.m, u.y, u.b].join('|')]) || [];
+    /* A standard package goes away on a unit when a package ordered on top replaces it: Ford lists the two as "Not available with" each other,
+       an added appearance package takes the place of the trim's standard appearance package (Lariat Black Appearance over Chrome Appearance),
+       or the added package is the full version of a standard "Less ..." package. */
+    const plain = (t) => String(t || '').toLowerCase().replace(/[®™]/g, '').replace(/[“”"]/g, '').replace(/\s+/g, ' ').trim();
+    const notWith = (i) => { const t = i && i.d != null ? String(D.texts[i.d] || '') : '', k = t.search(/not available with/i); if (k < 0) return ''; const rest = t.slice(k), e = rest.search(/\|\s+\|/); return plain(e < 0 ? rest : rest.slice(0, e)); };
+    const replacedBy = (u, stdName) => { const s = plain(stdName); for (const c of u.O) { const i = info(u, c); if (!isPkg(i)) continue; const a = plain(i.n); if (!a || a === s) continue;
+        if (notWith(i).includes(s)) return i.n;
+        if (/appearance package/.test(s) && /appearance package/.test(a)) return i.n;
+        if (/^less /.test(s) && a.endsWith(s.slice(5))) return i.n; } return ''; };
+    const liveStd = (u) => stdOf(u).filter(n => !replacedBy(u, n));
+    const stdNames = [...new Set(units.flatMap(liveStd))].filter(n => !opts.some(o => o.name === n)).sort();
+    for (const n of stdNames) opts.push({ name: n, vals: units.map(u => liveStd(u).includes(n) ? 'Standard' : '—'), sec: 'Packages' });
+    for (const o of opts) if (o.sec === 'Packages') o.vals = o.vals.map((v, k) => v === '—' && liveStd(units[k]).includes(o.name) ? 'Standard' : v);
     const all = [...basics.map(r => ({ name: r[0], vals: units.map(r[1]), sec: 'The basics' })), ...mech.map(r => ({ name: r[0], vals: units.map(r[1]), sec: 'Mechanical' })).filter(r => r.vals.some(Boolean)), ...opts.filter(r => r.sec === 'Mechanical'), ...opts.filter(r => r.sec === 'Packages'), ...opts.filter(r => r.sec === 'Options')]; for (const r of all) r.diff = new Set(r.vals).size > 1;
     const nd = all.filter(r => r.diff).length, lab = el('label', 'hint'), cb = el('input'); cb.type = 'checkbox'; cb.id = 'cmpDiff'; cb.checked = onlyDiff;
     cb.addEventListener('change', () => { onlyDiff = cb.checked; drawCompare(); }); lab.append(cb, document.createTextNode(' Show only what is different (' + nd + ' ' + plural(nd, 'thing', 'things') + ')')); box.append(lab);
@@ -254,7 +265,7 @@
       const prep = (r) => ({ ...r, k: r.k === undefined ? 1 : +r.k, cnt: +r.cnt || 0, sc: +r.sc || 0, O: new Set(r.o ? r.o.split('|') : []) });
       U = csv(u).map(prep); P = csv(p).map(prep); C = c;
       if (saved && saved.S && saved.S.m && U.concat(P).some(x => x.m === saved.S.m)) { S = { ...blank(), ...saved.S, o: [...(saved.S.o || [])] }; optQuery = saved.optQuery || ''; }
-      $('foot').textContent = 'Our units are from the ' + day(C.lot) + ' inventory snapshot. Options come from the vehicle locator pull of ' + day(C.pulled) + ', which also covers ' + C.dealers + ' other Ford dealers within 100 miles. Main lot or overflow lot is where the vehicle locator last placed each unit (' + (C.lotmap ? day(C.lotmap) : 'latest read') + '); a unit that says only “On the lot” has no location signal. Nothing on this page can be changed; the only thing it sends is a build for Logan to watch for.';
+      $('foot').textContent = 'Our units are from the ' + day(C.lot) + ' inventory snapshot. Options come from the vehicle locator pull of ' + day(C.pulled) + ', which also covers ' + C.dealers + ' other Ford dealers within 100 miles. Main lot or overflow lot is where the vehicle locator last placed each unit (' + (C.lotmap ? day(C.lotmap) : 'latest read') + '); a unit the locator places outside both lots shows as Showroom until Logan verifies it, and a unit that says only “On the lot” has no location signal. Nothing on this page can be changed; the only thing it sends is a build for Logan to watch for.';
       draw();
       Promise.all([window.claude?.use?.('db'), window.claude?.use?.('user')]).then(([db, user]) => { DB = db || null; ME = user || null; watchRequests(); }).catch(() => { });
     }).catch(() => { $('steps').replaceChildren(el('div', 'card', 'The inventory files did not load. Reload the page; if it keeps happening, ask for a fresh link.')); });

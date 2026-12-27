@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sales staff dashboard</title>
-<meta name="claude:search" content="A vehicle finder for a Ford store's sales staff. Pick a model, trim, equipment group, engine, paint and options step by step, and a running count shows how many matching units are on the lot, down to the stock numbers. When nothing matches exactly it lists the closest units and what each is missing, or says nothing is on the lot and suggests a dealer trade. Staff can look up stock numbers, compare units side by side with each package spelled out, and send a build they could not find to the manager. Two columns, blue accent, light and dark themes.">
+<meta name="claude:search" content="A vehicle finder for a Ford store's sales staff. Pick a model, trim, equipment group, engine, paint and options step by step, and a running count shows how many matching units are on the lot, down to the stock numbers. When nothing matches exactly it lists the closest units and what each is missing, or says nothing is on the lot and suggests a dealer trade. Staff can look up stock numbers, compare units side by side with each package spelled out, and send a build they could not find to the manager. A Compare tab sets two models side by side. Two columns, blue accent, light and dark themes.">
 <style>
 /* Same panels and spacing as the Ford Inventory Analytics dashboard, with a blue accent and plain bold figures.
    Layout idea: choices stack on the left as numbered steps; the build and its countdown stay pinned on the right. */
@@ -131,6 +131,21 @@ h3 { font-size: var(--head); font-weight: 500; margin: 4px 0 0; }
 .pk-d[open] > summary { color: var(--accent); }
 .pk-b { padding: 6px 2px 2px; font-size: var(--cap); }
 .pk-b .pk-d { background: var(--panel); }
+/* Compare models tab */
+#cmpm { gap: 16px; }
+#cmpm .card { border-top: 3px solid var(--accent); }
+.cm-pick { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.cm-side { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; background: var(--bg); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 12px; }
+.cm-cap { flex-basis: 100%; font-size: var(--cap); font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .06em; }
+.cm-lab { font-size: var(--cap); color: var(--muted); }
+.cm-sel { font: inherit; font-size: var(--body); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 6px 8px; max-width: 100%; }
+.cm-sel:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.cm-t { font-size: var(--body); table-layout: fixed; } .cm-t th:first-child { width: 22%; } .cm-t thead th { font-size: var(--head); }
+.cm-t td { overflow-wrap: anywhere; }
+.cm-sub { font-size: var(--cap); color: var(--muted); font-weight: 400; }
+.cm-add { color: var(--warn); font-weight: 500; }
+.cm-li { padding-left: 12px; text-indent: -10px; margin: 2px 0; } .cm-li::before { content: "• "; } .cm-li .cm-sub { text-indent: 0; }
+@media (max-width: 700px) { .cm-pick { grid-template-columns: minmax(0, 1fr); } .cm-t { table-layout: auto; } }
 [hidden] { display: none !important; }
 @media (max-width: 860px) { .cols { grid-template-columns: minmax(0, 1fr); } aside { position: static; max-height: none; order: -1; } }
 </style>
@@ -144,6 +159,7 @@ h3 { font-size: var(--head); font-weight: 500; margin: 4px 0 0; }
   </header>
   <div class="seg tabs" role="tablist" aria-label="Sections">
     <button type="button" role="tab" id="tabFind" aria-controls="find" aria-selected="true" aria-pressed="true">Find a vehicle</button>
+    <button type="button" role="tab" id="tabCm" aria-controls="cmpm" aria-selected="false" aria-pressed="false">Compare models</button>
     <button type="button" role="tab" id="tabPk" aria-controls="pkgs" aria-selected="false" aria-pressed="false">Packages</button>
   </div>
   <div id="find" role="tabpanel" aria-labelledby="tabFind" class="pane">
@@ -158,13 +174,15 @@ h3 { font-size: var(--head); font-weight: 500; margin: 4px 0 0; }
   </div>
   <div class="card" id="compare" hidden></div>
   </div>
+  <div id="cmpm" role="tabpanel" aria-labelledby="tabCm" class="pane" hidden></div>
   <div id="pkgs" role="tabpanel" aria-labelledby="tabPk" class="pane" hidden></div>
 </div>
 <script src="app.js"></script>
 <script src="packages.js"></script>
+<script src="compare.js"></script>
 <script>
-(() => { const tabs = [['tabFind', 'find'], ['tabPk', 'pkgs']];
-  const show = (id) => { for (const [t, p] of tabs) { const on = t === id, b = document.getElementById(t); b.setAttribute('aria-selected', on); b.setAttribute('aria-pressed', on); document.getElementById(p).hidden = !on; } if (id === 'tabPk' && window.salesPackages) window.salesPackages(); };
+(() => { const tabs = [['tabFind', 'find'], ['tabCm', 'cmpm'], ['tabPk', 'pkgs']];
+  const show = (id) => { for (const [t, p] of tabs) { const on = t === id, b = document.getElementById(t); b.setAttribute('aria-selected', on); b.setAttribute('aria-pressed', on); document.getElementById(p).hidden = !on; } if (id === 'tabPk' && window.salesPackages) window.salesPackages(); if (id === 'tabCm' && window.salesCompare) window.salesCompare(); };
   for (const [t] of tabs) document.getElementById(t).addEventListener('click', () => show(t)); })();
 </script>
 </body>
