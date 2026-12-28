@@ -132,6 +132,31 @@ h3 { font-size: var(--head); font-weight: 500; margin: 4px 0 0; }
 .pk-b { padding: 6px 2px 2px; font-size: var(--cap); }
 .pk-b .pk-d { background: var(--panel); }
 #fctp { gap: 16px; } #fctp .card { border-top: 3px solid var(--accent); } .fc-t { font-size: var(--body); } .fc-t thead th { font-size: var(--cap); color: var(--muted); text-align: left; }
+/* Packages tab: trim-by-trim build-up */
+#pkgs { gap: 16px; } #pkgs > .card { border-top: 3px solid var(--accent); }
+.pl-jump { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.pl-chip { font: inherit; font-size: var(--cap); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; cursor: pointer; }
+.pl-chip:hover, .pl-chip:focus-visible { border-color: var(--accent); color: var(--accent); outline: none; }
+.pl-trim { scroll-margin-top: 12px; gap: 10px; }
+.pl-top { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; } .pl-top h2 { font-size: calc(var(--title) * .9); font-weight: 650; }
+.pl-step { font-size: var(--cap); font-weight: 600; color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 2px 10px; }
+.pl-h { margin: 8px 0 0; font-size: var(--cap); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.pl-rail { display: flex; flex-direction: column; gap: 10px; border-left: 3px solid var(--accent); padding-left: 14px; margin-left: 6px; }
+.pl-step-box { position: relative; background: var(--bg); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 12px; }
+.pl-step-box::before { content: ""; position: absolute; left: -23px; top: 14px; width: 12px; height: 12px; border-radius: 50%; background: var(--panel); border: 3px solid var(--accent); }
+.pl-step-box.is-std::before { background: var(--accent); }
+.pl-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.pl-name { font-weight: 600; font-size: var(--head); } .pl-code { font-size: var(--cap); color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; }
+.pl-price { margin-left: auto; font-size: var(--cap); font-weight: 600; border-radius: 999px; padding: 2px 9px; white-space: nowrap; }
+.pl-price.std { background: var(--ok-soft); color: var(--ok); } .pl-price.add { background: var(--accent-soft); color: var(--accent); } .pl-price.some { background: var(--warn-soft); color: var(--warn); }
+.pl-body { display: flex; flex-direction: column; gap: 4px; margin-top: 6px; }
+.pl-lead { font-weight: 500; } .pl-note { color: var(--muted); font-size: var(--cap); }
+.pl-sub { font-size: var(--cap); font-weight: 600; color: var(--muted); margin-top: 4px; }
+.pl-list { margin: 0; padding-left: 18px; columns: 2 280px; column-gap: 28px; } .pl-list li { break-inside: avoid; margin: 1px 0; }
+.pl-pkg, .pl-more { border: 1px solid var(--line); border-radius: var(--r); padding: 8px 12px; background: var(--panel); }
+.pl-pkg > summary, .pl-more > summary, .pl-info > summary { cursor: pointer; } .pl-pkg > summary .pl-head { display: inline-flex; width: calc(100% - 22px); vertical-align: baseline; }
+.pl-pkg[open] { background: var(--bg); } .pl-more > summary { font-weight: 500; color: var(--muted); }
+.pl-info { margin-top: 4px; font-size: var(--cap); color: var(--muted); } .pl-info .pl-list { columns: 1; }
 /* Lease one pager tab */
 #lease { gap: 16px; } #lease .card { border-top: 3px solid var(--accent); }
 .ls-notes { margin: 0; padding-left: 18px; color: var(--muted); font-size: var(--cap); display: flex; flex-direction: column; gap: 2px; }
@@ -189,7 +214,7 @@ h3 { font-size: var(--head); font-weight: 500; margin: 4px 0 0; }
   <div id="lease" role="tabpanel" aria-labelledby="tabLs" class="pane" hidden></div>
 </div>
 <script src="app.js"></script>
-<script src="packages.js"></script>
+<script src="packages2.js"></script>
 <script src="compare.js"></script>
 <script src="fctp.js"></script>
 <script src="lease.js"></script>
