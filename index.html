@@ -131,6 +131,7 @@ h3 { font-size: var(--head); font-weight: 500; margin: 4px 0 0; }
 .pk-d[open] > summary { color: var(--accent); }
 .pk-b { padding: 6px 2px 2px; font-size: var(--cap); }
 .pk-b .pk-d { background: var(--panel); }
+#fctp { gap: 16px; } #fctp .card { border-top: 3px solid var(--accent); } .fc-t { font-size: var(--body); } .fc-t thead th { font-size: var(--cap); color: var(--muted); text-align: left; }
 /* Compare models tab */
 #cmpm { gap: 16px; }
 #cmpm .card { border-top: 3px solid var(--accent); }
@@ -161,6 +162,7 @@ h3 { font-size: var(--head); font-weight: 500; margin: 4px 0 0; }
     <button type="button" role="tab" id="tabFind" aria-controls="find" aria-selected="true" aria-pressed="true">Find a vehicle</button>
     <button type="button" role="tab" id="tabCm" aria-controls="cmpm" aria-selected="false" aria-pressed="false">Compare models</button>
     <button type="button" role="tab" id="tabPk" aria-controls="pkgs" aria-selected="false" aria-pressed="false">Packages</button>
+    <button type="button" role="tab" id="tabFc" aria-controls="fctp" aria-selected="false" aria-pressed="false">FCTP</button>
   </div>
   <div id="find" role="tabpanel" aria-labelledby="tabFind" class="pane">
   <div class="cols">
@@ -176,13 +178,15 @@ h3 { font-size: var(--head); font-weight: 500; margin: 4px 0 0; }
   </div>
   <div id="cmpm" role="tabpanel" aria-labelledby="tabCm" class="pane" hidden></div>
   <div id="pkgs" role="tabpanel" aria-labelledby="tabPk" class="pane" hidden></div>
+  <div id="fctp" role="tabpanel" aria-labelledby="tabFc" class="pane" hidden></div>
 </div>
 <script src="app.js"></script>
 <script src="packages.js"></script>
 <script src="compare.js"></script>
+<script src="fctp.js"></script>
 <script>
-(() => { const tabs = [['tabFind', 'find'], ['tabCm', 'cmpm'], ['tabPk', 'pkgs']];
-  const show = (id) => { for (const [t, p] of tabs) { const on = t === id, b = document.getElementById(t); b.setAttribute('aria-selected', on); b.setAttribute('aria-pressed', on); document.getElementById(p).hidden = !on; } if (id === 'tabPk' && window.salesPackages) window.salesPackages(); if (id === 'tabCm' && window.salesCompare) window.salesCompare(); };
+(() => { const tabs = [['tabFind', 'find'], ['tabCm', 'cmpm'], ['tabPk', 'pkgs'], ['tabFc', 'fctp']];
+  const show = (id) => { for (const [t, p] of tabs) { const on = t === id, b = document.getElementById(t); b.setAttribute('aria-selected', on); b.setAttribute('aria-pressed', on); document.getElementById(p).hidden = !on; } if (id === 'tabPk' && window.salesPackages) window.salesPackages(); if (id === 'tabCm' && window.salesCompare) window.salesCompare(); if (id === 'tabFc' && window.salesFctp) window.salesFctp(); };
   for (const [t] of tabs) document.getElementById(t).addEventListener('click', () => show(t)); })();
 </script>
 </body>
