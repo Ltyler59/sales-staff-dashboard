@@ -43,7 +43,6 @@ stock,vin8,y,m,b,g,e,p,o,msrp,st,k,wb,cnt,sc,stage,lot,area
 33F0100N,VEA24228,2027,Expedition,U1M,600A,998,Nocturnal Blue Metallic,59J|60D|61E|64B,86260,On lot,1,123,4,6,,No location signal,
 33F0066N,VEA34101,2027,Expedition,U1M,600A,99G,Nocturnal Blue Metallic,19B|59J|60D|61E,88070,On lot,1,123,30,3,,Main lot,Super Duty & Transit
 270000,VEA03908,2027,Expedition,U1M,600A,99G,Marsh Gray,19B|59J|60D|61E|67D,91145,On lot,1,123,1,7,,Main lot,Store/Showroom
-33F0148N,VEA35064,2027,Expedition,U1M,600A,99G,Star White Met Tri-coat,19B|59J|60D|61E,88590,On lot,1,123,30,3,,Overflow lot,Overflow
 33F0071N,VGA64553,2027,Explorer,K8D,200A,99H,Star White Met Tri-coat,68A,48100,On lot,1,119,36,3,,Main lot,Explorers/Broncos/Bsports
 33F0127N,VGA65623,2027,Explorer,K8D,200A,99H,Carbonized Gray Metallic,439|64Y|68A,50395,On lot,1,119,52,2,,Overflow lot,Overflow
 33F0099N,VGA44666,2027,Explorer,K8D,200A,99H,Agate Black Metallic,64Y|68A,48940,On lot,1,119,41,3,,No location signal,
@@ -105,7 +104,6 @@ stock,vin8,y,m,b,g,e,p,o,msrp,st,k,wb,cnt,sc,stage,lot,area
 33F0002N,VGA32514,2027,Explorer,K8G,400A,99C,Star White Met Tri-coat,19G|50C|51G,64910,On lot,1,119,31,3,,Main lot,Explorers/Broncos/Bsports
 263594,TGC32378,2026,Explorer,K8G,400A,99C,Carbonized Gray Metallic,51G,63215,On lot,1,119,44,3,,Main lot,Store/Showroom
 263471,TGB40776,2026,Explorer,K8G,400A,99C,Carbonized Gray Metallic,51G,63470,On lot,1,119,44,3,,Main lot,Explorers/Broncos/Bsports
-263595,TGC47293,2026,Explorer,K8G,400A,99C,Agate Black Metallic,51G,63215,On lot,1,119,44,3,,Overflow lot,Overflow
 273719,VGA38999,2027,Explorer,K8H,600A,99C,Agate Black Metallic,21B|439|50C|68U,63145,On lot,1,119,47,3,,Overflow lot,Overflow
 33F0175N,VGA34993,2027,Explorer,K8H,600A,99C,Star White Met Tri-coat,21B|439|50C|68U,64350,On lot,1,119,47,3,,Main lot,Explorers/Broncos/Bsports
 33F0146N,VGA66200,2027,Explorer,K8H,600A,99C,Star White Met Tri-coat,21B|439|50C|68U,64155,On lot,1,119,47,3,,Main lot,Explorers/Broncos/Bsports
@@ -144,7 +142,6 @@ stock,vin8,y,m,b,g,e,p,o,msrp,st,k,wb,cnt,sc,stage,lot,area
 33F0252N,TLE81693,2026,Ranger,R4K,500A,99H,Desert Sand,61B|67G|76J|90B,53585,In transit,1,128,2,6,,,
 33F0253N,TLE81833,2026,Ranger,R4K,500A,99H,Carbonized Gray Metallic,53R,50410,In transit,1,128,2,6,,,
 33F0251N,TLE80657,2026,Ranger,R4K,500A,99H,Velocity Blue Metallic,53R,50805,In transit,1,128,2,6,,,
-33F0178N,TLE53077,2026,Ranger,R4K,500A,99P,Shadow Black,18D|61B|67G,54965,On lot,1,128,1,7,,Main lot,Ranger/Mavericks/Overflow
 33F0235N,TLE79503,2026,Ranger,R4K,500A,99P,Avalanche,18D|61B|67G|76J|914,57055,In transit,1,128,3,6,,,
 33F0250N,TLE80457,2026,Ranger,R4K,500A,99P,Ruby Red Met Tntd Clearcoat,18D|61B|67G|76J|90B|914,57925,In transit,1,128,1,7,,,
 33F0249N,TLE76866,2026,Ranger,R4P,100A,99H,Oxford White,53R|64E,40300,In transit,1,128,2,6,,,
@@ -153,7 +150,6 @@ stock,vin8,y,m,b,g,e,p,o,msrp,st,k,wb,cnt,sc,stage,lot,area
 33F0227N,VKD18063,2027,F-150,W2L,200A,99C,Agate Black Metallic,,52390,In transit,1,145,13,5,plant,,
 33F0226N,VKD18398,2027,F-150,W3L,302A,99C,Agate Black Metallic,193,61415,In transit,1,145,16,4,,,
 33F0228N,VKD17236,2027,F-150,W3L,301A,99C,Oxford White,193|55A|67T,57750,In transit,1,145,1,7,plant,,
-33F0162N,TKF31637,2026,F-150,W3L,302A,99P,Carbonized Gray Metallic,19P,61905,On lot,1,145,61,2,,Overflow lot,Overflow
 33F0168N,TKF34192,2026,F-150,W3L,302A,99P,Oxford White,19P,61905,In transit,1,145,61,2,plant,,
 33F0179N,TKF67122,2026,F-150,W3L,302A,99P,Avalanche,19P|67T|68L,64295,On lot,1,145,3,6,,Main lot,Expedition & F-150
 33F0154N,VFA05364,2027,F-150,W1R,801A,99G,Shelter Green,,84530,On lot,1,145,5,6,,Main lot,Expedition & F-150
@@ -186,7 +182,6 @@ stock,vin8,y,m,b,g,e,p,o,msrp,st,k,wb,cnt,sc,stage,lot,area
 33F0191N,VFA39336,2027,F-150,W4L,400A,998,Birch Sand,53T,64390,On lot,1,145,2,6,,Main lot,Expedition & F-150
 33F0247N,TFC56265,2026,F-150,W5L,502A,995,Star White Metallic Tricoat,195|43V|53T|55A,78160,On lot,1,145,1,7,,Main lot,Expedition & F-150
 33F0142N,TFA33107,2026,F-150,W5L,501A,995,Agate Black Metallic,53T|68L,72255,On lot,1,145,1,7,,Main lot,Expedition & F-150
-33F0213N,TFC46440,2026,F-150,W5L,502A,995,Star White Metallic Tricoat,195|43V|55A,77895,On lot,1,145,1,7,,Main lot,Expedition & F-150
 260168,TFB24196,2026,F-150,W5L,501A,998,Ruby Red Metallic Tinted Cc,195|53T,73690,On lot,1,145,18,4,,No location signal,
 260148,TFB26216,2026,F-150,W5L,502A,998,Ruby Red Metallic Tinted Cc,195|43V|53T|68L,79240,On lot,1,145,15,5,,No location signal,
 260167,TFB30038,2026,F-150,W5L,501A,998,Ruby Red Metallic Tinted Cc,195|53T,73690,On lot,1,145,15,5,,Main lot,Expedition & F-150
@@ -204,7 +199,6 @@ stock,vin8,y,m,b,g,e,p,o,msrp,st,k,wb,cnt,sc,stage,lot,area
 33F0086N,TFC46512,2026,F-150,W5L,501A,99D,Antimatter Blue Metallic,195|53T,73280,On lot,1,145,4,6,,Main lot,Expedition & F-150
 263771,TFC49328,2026,F-150,W5L,501A,99D,Agate Black Metallic,195|53T,72885,On lot,1,145,4,6,,Main lot,Store/Showroom
 263675,TFC56806,2026,F-150,W5L,501A,99D,Star White Metallic Tricoat,195|43V|477|50M|53T|68L,79325,On lot,1,145,7,5,,Main lot,Store/Showroom
-263743,TFC31025,2026,F-150,W5L,501A,99D,Antimatter Blue Metallic,195|53T|55A,73855,On lot,1,145,7,5,,Main lot,Store/Showroom
 33F0243N,VFA42195,2027,F-150,W6L,601A,995,Star White Metallic Tricoat,43V,78760,On lot,1,145,1,7,,No location signal,
 33F0008N,TFC50206,2026,F-150,W7L,702A,998,Agate Black Metallic,43V|55A,85540,On lot,1,145,13,5,,No location signal,
 263438,TFB50888,2026,F-150,W7L,702A,998,Carbonized Gray Metallic,43V|55A,86225,On lot,1,145,13,5,,Main lot,Expedition & F-150
@@ -219,7 +213,6 @@ stock,vin8,y,m,b,g,e,p,o,msrp,st,k,wb,cnt,sc,stage,lot,area
 33F0085N,TFC51351,2026,F-150,W7L,703A,99D,Star White Metallic Tricoat,43V,93285,On lot,1,145,11,5,,Main lot,Expedition & F-150
 33F0069N,TFC47236,2026,F-150,W7L,703A,99D,Agate Black Metallic,43V,92290,On lot,1,145,11,5,,Main lot,Expedition & F-150
 33F0170N,TKF29842,2026,F-150,X3L,301A,998,Oxford White,53T|86B,58160,On lot,1,145,5,6,,No location signal,
-263101,TEC27155,2026,Super Duty,F3B,613A,99N,Oxford White,17X|18B|43B|473|52S|592|66S|67B|86M|91S|TDX,60685,On lot,1,142,1,7,,Main lot,Store/Showroom
 263615,TEF54476,2026,Super Duty,F3B,613A,99N,Oxford White,17X|18B|47B|52S|53W|592|66S|67B|76S|86M|TDX,62260,On lot,1,142,2,6,,Overflow lot,Overflow
 273802,VEC51657,2027,Super Duty,F3B,613A,99N,Oxford White,17X|18B|43B|47B|52S|53W|54F|592|66L|86M|874|TDX,61740,On lot,1,142,1,7,,Overflow lot,Overflow
 263614,TEF53438,2026,Super Duty,F3B,613A,99N,Oxford White,17X|18B|47B|52S|53W|592|66S|67B|76S|86M|TDX,62440,On lot,1,142,2,6,,Overflow lot,Overflow

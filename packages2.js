@@ -75,7 +75,9 @@
     if (!b.sections.length && !b.lead) box.append(el('div', 'pl-note', 'Ford does not list the contents for this one.'));
     if (b.info.length) { const d = el('details', 'pl-info'); d.append(el('summary', '', 'Ordering notes')); for (const s of b.info) { if (s.title) d.append(el('div', 'pl-sub', s.title)); const ul = el('ul', 'pl-list'); for (const i of s.items) ul.append(el('li', '', i)); d.append(ul); } if (S.q) d.open = true; box.append(d); }
     return box; };
-  const head = (name, code, r) => { const h = el('div', 'pl-head'); h.append(el('span', 'pl-name', name)); if (code && !name.includes(code)) h.append(el('span', 'pl-code', code)); const [t, c] = price(r); h.append(el('span', 'pl-price ' + c, t)); return h; };
+  const SC = () => window.salesScreens || null;
+  const head = (name, code, r) => { const h = el('div', 'pl-head'); h.append(el('span', 'pl-name', name)); if (code && !name.includes(code)) h.append(el('span', 'pl-code', code));
+    if (SC()) for (const c of SC().changes(SC().trim(r.Model, r.Year, r.Trim), code, name)) h.append(el('span', 'pl-scr', c)); const [t, c] = price(r); h.append(el('span', 'pl-price ' + c, t)); return h; };
 
   function trimCard(trim, n, total, rows) {
     const groups = rows.filter(r => r.Group === 'Equipment groups').sort((a, b) => (a.Status === 'Standard' ? 0 : 1) - (b.Status === 'Standard' ? 0 : 1) || (+a.Price || 0) - (+b.Price || 0) || a.Code.localeCompare(b.Code));
@@ -88,6 +90,8 @@
     const top = el('div', 'pl-top'); top.append(el('span', 'pl-step', 'Step ' + (n + 1) + ' of ' + total), el('h2', '', trim)); card.append(top);
     const eng = [], es = new Set(); for (const r of rows.filter(r => r.Group === 'Powertrain' && r.Sub === 'Engine')) if (!es.has(r.Item)) { es.add(r.Item); eng.push(r.Item.replace(/ with Auto Start-Stop Technology/i, '') + ' (' + price(r)[0].replace(/^\+/, '+').toLowerCase() + ')'); }
     if (eng.length && !S.q) card.append(el('p', 'hint', 'Engines: ' + eng.join(' · ')));
+    if (SC() && !S.q) { const rec = SC().trim(S.m, S.y, trim), bits = ['center', 'cluster'].map(k => { const t = SC().line(rec, k); return t ? [SC().names[k], t] : null; }).filter(Boolean);
+      if (bits.length) { const p = el('p', 'pl-screens'); p.append(el('b', '', 'Screens')); for (const [n, t] of bits) { const s = el('span', '', n + ': '); s.append(el('strong', '', t)); p.append(s); } card.append(p); } }
     if (gB.length) { card.append(el('h3', 'pl-h', groups.length > 1 ? 'Equipment groups, from the standard one up' : 'Equipment group'));
       const rail = el('div', 'pl-rail'); for (const [r, b] of gB) { const box = el('div', 'pl-step-box' + (r.Status === 'Standard' ? ' is-std' : '')); box.append(head(r.Item, r.Code, r), listBody(b)); rail.append(box); } card.append(rail); }
     if (pB.length) { card.append(el('h3', 'pl-h', 'Packages you can add to the ' + trim));
@@ -124,7 +128,7 @@
   window.salesPackages = () => { const pg = document.getElementById('pkgs'); if (!pg || state) return; state = 'loading';
     const note = el('div', 'card'); note.append(el('p', 'hint', 'Loading Ford’s package lists…')); pg.replaceChildren(note);
     const text = (f) => fetch(f).then(r => { if (!r.ok) throw new Error(f); return r.text(); });
-    Promise.all([text('pkg_build.csv'), text('pkg_build_desc.csv'), text('pkg_lists.csv'), text('pkg_changes.csv').catch(() => '')])
+    Promise.all([text('pkg_build.csv'), text('pkg_build_desc.csv'), text('pkg_lists.csv'), text('pkg_changes.csv').catch(() => ''), SC() ? SC().ready : null])
       .then(([b, d, l, c]) => { DATA.build = csv(b); DATA.desc = new Map(csv(d).map(r => [r.D, r.Text])); DATA.lists = csv(l); DATA.changes = c ? csv(c) : []; state = 'ready'; draw(); })
       .catch(() => { state = ''; note.replaceChildren(el('p', 'hint', 'The package lists could not be loaded. Switch tabs and come back to try again.')); });
   };

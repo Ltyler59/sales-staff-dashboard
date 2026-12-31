@@ -1,327 +1,617 @@
-Model,Stock,Yr,Age,Trim,Ext,Int,Lender,Online,Due,Pmt,Mo,Ends
-Bronco,260045,26,201,Big Bend,White,Dark Gray W/Black Onyx,U.S. Bank,43310,2386,329,36,12/31
-Bronco,263418,26,300,Base,Gray,Dark Gray W/Black Onyx,U.S. Bank,42269,2687,359,42,12/31
-Bronco,33F0139N,26,73,Big Bend,Gray,Black Onyx,U.S. Bank,47118,3025,439,42,12/31
-Bronco,33F0103N,26,77,Big Bend,Black,Black Onyx,U.S. Bank,47299,3047,439,42,12/31
-Bronco,33F0214N,26,40,Big Bend,Gray,Seats Black Onyx Interior,Ford Credit,47528,2825,439,36,1/4
-Bronco,263657,26,110,Big Bend,Black,Black Onyx,U.S. Bank,48298,3168,469,42,12/31
-Bronco,260142,26,108,Big Bend,White,Dark Space Gray,U.S. Bank,48757,3224,479,42,12/31
-Bronco,263442,26,291,Base,White,Dark Gray W/Black Onyx,Ford Credit,48669,3584,499,48,1/4
-Bronco,33F0123N,26,49,Outer Banks,White,Black Onyx,U.S. Bank,52652,3790,539,48,12/31
-Bronco,263606,26,143,Big Bend,Black,Black Onyx,Ford Credit,52787,3756,539,48,1/4
-Bronco,33F0133N,26,49,Outer Banks,Red,Black Onyx,U.S. Bank,53110,3818,549,48,12/31
-Bronco,263379,26,133,Outer Banks,Red,Black Onyx,U.S. Bank,51887,3880,559,48,12/31
-Bronco,33F0204N,26,47,Outer Banks,Gray,Trimmed Seats Black Onyx Interior,U.S. Bank,52789,3851,559,48,12/31
-Bronco,33F0205N,26,47,Outer Banks,Beige,,U.S. Bank,53113,3890,559,48,12/31
-Bronco,33F0119N,26,42,Outer Banks,White,Black Onyx,U.S. Bank,53517,3894,559,48,12/31
-Bronco,263757,26,81,Outer Banks,Red,Black Onyx,U.S. Bank,54998,4015,589,48,12/31
-Bronco,263603,26,133,Badlands,White,Black Onyx,U.S. Bank,62725,4412,669,48,12/31
-Bronco,263509,26,245,Badlands,Blue,Black Onyx,U.S. Bank,63169,4462,679,48,12/31
-Bronco,33F0298N,27,,Outer Banks,,,Ford Credit,50980,4543,689,48,1/4
-Bronco,33F0301N,27,,Outer Banks,,,Ford Credit,50980,4543,689,48,1/4
-Bronco,260141,26,146,Badlands,Black,Black Onyx,U.S. Bank,63812,4539,689,48,12/31
-Bronco,33F0304N,27,,Outer Banks,,,Ford Credit,51475,4577,699,48,1/4
-Bronco,33F0303N,27,,Outer Banks,,,Ford Credit,51475,4577,699,48,1/4
-Bronco,33F0299N,27,,Outer Banks,,,Ford Credit,51475,4577,699,48,1/4
-Bronco,263519,26,126,Outer Banks,Red,Black Onyx,Ford Credit,63687,4635,709,48,1/4
-Bronco,263658,26,103,Badlands,Black,Black Onyx,U.S. Bank,64901,4669,719,48,12/31
-Bronco,263761,26,81,Badlands,White,Black Onyx,U.S. Bank,65798,4777,739,48,12/31
-Bronco,263609,26,126,Badlands,White,Black Onyx,Ford Credit,67684,4940,769,48,1/4
-Bronco,33F0307N,27,,Badlands,,,Ford Credit,57445,5039,789,48,1/4
-Bronco,263376,26,285,Badlands,Blue,Black Onyx,Ford Credit,68969,5024,789,48,1/4
-Bronco,33F0300N,27,,Badlands,,,Ford Credit,57945,5073,799,48,1/4
-Bronco,33F0305N,27,,Badlands,,,Ford Credit,57945,5073,799,48,1/4
-Bronco,33F0306N,27,,Badlands,,,Ford Credit,57945,5073,799,48,1/4
-Bronco,33F0302N,27,,Badlands,,,Ford Credit,58440,5108,799,48,1/4
-Bronco,33F0309N,27,,Raptor,,,Ford Credit,87180,7423,1259,48,1/4
-Bronco Sport,263330,26,300,Big Bend,Blue,Medium Lt Smoked Truffle,Ford Credit,31487,2350,329,36,1/4
-Bronco Sport,263629,26,103,Big Bend,Gray,Medium Lt Smoked Truffle,Ford Credit,33540,2349,329,36,1/4
-Bronco Sport,33F0101N,26,77,Big Bend,Black,Medium Lt Smoked Truffle,Ford Credit,33145,2470,359,36,1/4
-Bronco Sport,263628,26,90,Big Bend,Gray,Medium Lt Smoked Truffle,Ford Credit,33698,2489,359,36,1/4
-Bronco Sport,33F0073N,26,56,Big Bend,Gray,Medium Lt Smoked Truffle,Ford Credit,34415,2532,369,36,1/4
-Bronco Sport,263630,26,90,Big Bend,Red,Medium Lt Smoked Truffle,Ford Credit,34887,2529,369,36,1/4
-Bronco Sport,33F0109N,26,76,Big Bend,Gray,Medium Lt Smoked Truffle,Ford Credit,34040,2955,379,48,1/4
-Bronco Sport,260121,26,178,Outer Banks,Blue,Ebony/Roast,U.S. Bank,36054,2559,379,36,12/31
-Bronco Sport,263691,26,87,Big Bend,Gray,Medium Lt Smoked Truffle,Ford Credit,34898,3009,389,48,1/4
-Bronco Sport,263692,26,82,Big Bend,Gray,Medium Light Smoked Truffle,Ford Credit,35195,2591,389,36,1/4
-Bronco Sport,33F0090N,26,56,Big Bend,Red,Medium Lt Smoked Truffle,Ford Credit,35280,3024,389,48,1/4
-Bronco Sport,33F0131N,26,45,Big Bend,Black,Medium Lt Smoked Truffle,Ford Credit,35348,3022,389,48,1/4
-Bronco Sport,33F0093N,26,56,Outer Banks,Gray,Platinum Blue,U.S. Bank,36214,2629,389,36,12/31
-Bronco Sport,263627,26,90,Big Bend,White,Ebony,Ford Credit,36148,2636,399,36,1/4
-Bronco Sport,263626,26,104,Big Bend,Black,Ebony,Ford Credit,36398,2661,399,36,1/4
-Bronco Sport,33F0060N,26,68,Outer Banks,White,Platinum Blue,U.S. Bank,35998,2693,409,36,12/31
-Bronco Sport,263467,26,265,Outer Banks,Black,Platinum Blue,U.S. Bank,37247,2698,409,36,12/31
-Bronco Sport,33F0113N,26,76,Outer Banks,Gray,Ebony/Roast,U.S. Bank,37688,2712,409,36,12/31
-Bronco Sport,263577,26,152,Badlands,Black,Dark Space Gray,U.S. Bank,38969,2680,409,36,12/31
-Bronco Sport,33F0224N,27,34,Big Bend,White,All Trim Smoked Truffle,U.S. Bank,33085,2958,419,42,12/31
-Bronco Sport,263694,26,87,Big Bend,White,Medium Light Smoked Truffle,Ford Credit,36598,3143,419,48,1/4
-Bronco Sport,263575,26,151,Big Bend,Gray,Ebony,Ford Credit,37998,3183,419,48,1/4
-Bronco Sport,263625,26,118,Heritage,Gray,Navy Pier,Ford Credit,37587,3221,429,48,1/4
-Bronco Sport,263693,26,82,Big Bend,Black,Bronze Fire W/Brz Stitch,Ford Credit,37998,3228,429,48,1/4
-Bronco Sport,33F0174N,26,56,Outer Banks,Black,Ebony/Roast,U.S. Bank,38188,2774,429,36,12/31
-Bronco Sport,33F0061N,26,68,Outer Banks,Gray,Platinum Blue,U.S. Bank,38424,2803,439,36,12/31
-Bronco Sport,263700,26,90,Badlands,Black,Dark Space Gray,U.S. Bank,40241,2829,439,36,12/31
-Bronco Sport,33F0091N,26,56,Badlands,Gray,Dark Space Gray,U.S. Bank,40302,2825,439,36,12/31
-Bronco Sport,263623,26,108,Badlands,White,Dark Space Gray,U.S. Bank,40321,2826,439,36,12/31
-Bronco Sport,263702,26,87,Badlands,White,Dark Space Gray,U.S. Bank,40331,2828,439,36,12/31
-Bronco Sport,263576,26,152,Outer Banks,White,Ebony/Roast,Ford Credit,38941,3321,449,48,1/4
-Bronco Sport,263624,26,118,Badlands,Black,Dark Space Gray,U.S. Bank,40587,2847,449,36,12/31
-Bronco Sport,263631,26,90,Outer Banks,Black,Ebony/Roast,Ford Credit,39348,3351,459,48,1/4
-Bronco Sport,33F0098N,26,56,Badlands,White,Dark Space Gray,U.S. Bank,41054,2905,459,36,12/31
-Bronco Sport,33F0116N,26,42,Badlands,Red,Dark Space Gray,U.S. Bank,41089,2889,459,36,12/31
-Bronco Sport,33F0012N,26,68,Badlands,Black,Dark Space Gray,U.S. Bank,41105,2908,459,36,12/31
-Bronco Sport,263701,26,90,Badlands,Gray,Dark Space Gray,U.S. Bank,41298,2903,459,36,12/31
-Bronco Sport,33F0130N,26,45,Badlands,Gray,Dark Space Gray,U.S. Bank,41317,2905,459,36,12/31
-Bronco Sport,33F0246N,27,,Heritage,,,U.S. Bank,36975,3197,469,42,12/31
-Bronco Sport,263698,26,74,Outer Banks,Black,Platinum Blue,U.S. Bank,39399,2924,469,36,12/31
-Bronco Sport,33F0010N,26,68,Outer Banks,Red,Platinum Blue,Ford Credit,39648,3410,469,48,1/4
-Bronco Sport,33F0176N,26,56,Badlands,Black,Dark Space Gray,U.S. Bank,41281,2921,469,36,12/31
-Bronco Sport,33F0136N,26,45,Badlands,Orange,Dark Space Gray,U.S. Bank,41496,2927,469,36,12/31
-Bronco Sport,33F0265N,27,,Big Bend,,,U.S. Bank,36480,3470,479,48,12/31
-Bronco Sport,33F0011N,26,68,Outer Banks,Black,Platinum Blue,Ford Credit,40281,3458,479,48,1/4
-Bronco Sport,263703,26,87,Badlands,Red,Dark Space Gray,U.S. Bank,41592,2964,479,36,12/31
-Bronco Sport,33F0311N,27,,Outer Banks,,,U.S. Bank,36980,3504,489,48,12/31
-Bronco Sport,33F0194N,27,52,Heritage,Black,,U.S. Bank,37820,3261,489,42,12/31
-Bronco Sport,33F0221N,27,35,Heritage,Red,,U.S. Bank,38020,3279,489,42,12/31
-Bronco Sport,33F0203N,27,48,Heritage,Black,,U.S. Bank,38470,3289,489,42,12/31
-Bronco Sport,33F0169N,27,59,Heritage,Black,Navy Pier,U.S. Bank,38420,3298,499,42,12/31
-Bronco Sport,33F0260N,27,,Heritage,,,U.S. Bank,38475,3606,509,48,12/31
-Bronco Sport,33F0308N,27,,Heritage,,,U.S. Bank,38665,3619,509,48,12/31
-Bronco Sport,33F0188N,27,53,Heritage,Blue,Navy Pier,U.S. Bank,39415,3359,509,42,12/31
-Bronco Sport,33F0217N,27,40,Heritage,Blue,,U.S. Bank,40615,3763,539,48,12/31
-Bronco Sport,33F0266N,27,,Outer Banks,,,U.S. Bank,41245,3794,549,48,12/31
-Bronco Sport,33F0267N,27,,Outer Banks,,,U.S. Bank,41745,3831,549,48,12/31
-Bronco Sport,33F0223N,27,34,Outer Banks,White,Ebony Brown,U.S. Bank,42915,3971,579,48,12/31
-Expedition,273582,27,143,Active,Blue,Ultra Dark Space Gray,U.S. Bank,71587,5447,969,42,12/31
-Expedition,33F0122N,27,52,Platinum,Gray,Black Onyx,U.S. Bank,77980,6580,1089,48,12/31
-Expedition,260155,26,102,Platinum,Blue,Black Onyx,U.S. Bank,79487,6570,1089,48,12/31
-Expedition,33F0100N,27,77,Platinum,Blue,Black Onyx,U.S. Bank,81890,6795,1129,48,12/31
-Expedition,33F0148N,27,49,Platinum,White,Black Onyx,U.S. Bank,82590,6845,1139,48,12/31
-Expedition,33F0066N,27,66,Platinum,Blue,Black Onyx,U.S. Bank,82898,6881,1149,48,12/31
-Expedition,33F0129N,27,52,Platinum,Blue,Gray,U.S. Bank,84698,7097,1189,48,12/31
-Expedition,270000,27,132,Platinum,Gray,Black Onyx,U.S. Bank,84987,7132,1199,48,12/31
-Expedition,33F0287N,27,,Platinum,,,U.S. Bank,88300,7529,1279,48,12/31
-Expedition MAX,33F0111N,27,76,Active,Gray,Ultra Dark Space Gray,U.S. Bank,77198,6473,1069,48,12/31
-Expedition MAX,33F0295N,27,,Active,,,U.S. Bank,81285,6963,1169,48,12/31
-Expedition MAX,33F0138N,27,73,Platinum,White,Black Onyx,U.S. Bank,84376,7011,1179,48,12/31
-Expedition MAX,33F0231N,27,34,Platinum,Gray,Black Onyx,U.S. Bank,86369,7232,1219,48,12/31
-Expedition MAX,273704,27,89,Platinum,White,Black Onyx,U.S. Bank,86813,7234,1219,48,12/31
-Expedition MAX,33F0135N,27,45,Platinum,White,Black Onyx,U.S. Bank,88799,7422,1259,48,12/31
-Expedition MAX,33F0081N,27,60,Platinum,Black,Black Onyx,U.S. Bank,87445,7559,1279,48,12/31
-Expedition MAX,273581,27,159,Platinum,White,Mojave Dusk,U.S. Bank,92591,7874,1349,48,12/31
-Expedition MAX,33F0261N,27,,Platinum,,,U.S. Bank,97925,8513,1469,48,12/31
-Explorer,260162,26,102,ST-Line,Black,Onyx,Ford Credit,48287,2888,459,36,1/4
-Explorer,33F0165N,27,60,Active,Gray,,U.S. Bank,44150,2944,469,36,12/31
-Explorer,263587,26,140,Active,Black,Dark Space Gray,Ford Credit,48987,2945,469,36,1/4
-Explorer,33F0096N,27,81,Active,Blue,Ultra Dark Space Gray,U.S. Bank,44335,2960,479,36,12/31
-Explorer,263588,26,140,Active,White,Dark Space Gray,Ford Credit,49487,2976,479,36,1/4
-Explorer,33F0192N,27,52,Active,White,,U.S. Bank,43950,3003,489,36,12/31
-Explorer,33F0160N,27,35,Active,Black,Ultra Dark Space Gray,U.S. Bank,44595,3017,489,36,12/31
-Explorer,273637,27,110,Active,White,Ultra Dark Space Gray,U.S. Bank,44887,3011,489,36,12/31
-Explorer,33F0070N,27,66,Active,Red,Ultra Dark Space Gray,U.S. Bank,45107,3038,489,36,12/31
-Explorer,33F0071N,27,62,Active,White,Ultra Dark Space Gray,U.S. Bank,45309,3063,499,36,12/31
-Explorer,33F0237N,27,31,Active,Black,Gray,U.S. Bank,45645,3104,509,36,12/31
-Explorer,273710,27,,Active,,,U.S. Bank,44998,3128,519,36,12/31
-Explorer,33F0264N,27,,Active,,,U.S. Bank,45354,3195,529,36,12/31
-Explorer,33F0180N,27,35,Active,White,Ultra Dark Space Gray,U.S. Bank,46113,3162,529,36,12/31
-Explorer,33F0099N,27,77,Active,Black,Ultra Dark Space Gray,U.S. Bank,46340,3190,529,36,12/31
-Explorer,273638,27,90,Active,Gray,Ultra Dark Space Gray,Ford Credit,47198,3786,539,48,1/4
-Explorer,33F0289N,27,,Active,,,U.S. Bank,45905,3596,559,42,12/31
-Explorer,33F0120N,27,52,Active,Gray,Ultra Dark Space Gray,Ford Credit,47340,3861,559,48,1/4
-Explorer,33F0185N,27,53,Active,Red,,Ford Credit,47815,3846,559,48,1/4
-Explorer,273639,27,90,Active,White,Ultra Dark Space Gray,Ford Credit,47874,3881,559,48,1/4
-Explorer,33F0290N,27,,Active,,,U.S. Bank,46400,3625,569,42,12/31
-Explorer,33F0005N,27,74,Active,Black,Ultra Dark Space Gray,U.S. Bank,47511,3336,569,36,12/31
-Explorer,33F0234N,27,33,ST-Line,Blue,W Perforated Inserts Onyx Interior,U.S. Bank,48030,3337,569,36,12/31
-Explorer,33F0238N,27,31,Active,Blue,Gray,Ford Credit,48435,3930,569,48,1/4
-Explorer,33F0127N,27,52,Active,Gray,Ultra Dark Space Gray,Ford Credit,48395,3950,579,48,1/4
-Explorer,33F0186N,27,35,Active,Black,,Ford Credit,48465,3954,579,48,1/4
-Explorer,33F0259N,27,,Active,,,Ford Credit,49708,4037,589,48,1/4
-Explorer,33F0072N,27,66,ST-Line,Black,Onyx,Ford Credit,50746,4027,589,48,1/4
-Explorer,260177,26,136,Tremor,White,Onyx,Ford Credit,60287,4046,589,48,1/4
-Explorer,273721,27,104,ST-Line,Black,Onyx,Ford Credit,50999,4069,599,48,1/4
-Explorer,33F0134N,27,49,ST-Line,Gray,Onyx,Ford Credit,51335,4097,599,48,1/4
-Explorer,33F0211N,27,45,ST-Line,Gray,,Ford Credit,51369,4078,599,48,1/4
-Explorer,273647,27,108,ST-Line,White,Onyx,Ford Credit,51487,4082,599,48,1/4
-Explorer,33F0079N,27,63,ST-Line,White,Onyx,Ford Credit,51511,4095,599,48,1/4
-Explorer,33F0218N,27,40,ST-Line,Gray,,Ford Credit,51730,4093,599,48,1/4
-Explorer,263471,26,278,ST,Gray,Onyx,Ford Credit,59687,4098,599,48,1/4
-Explorer,263590,26,60,Tremor,White,Onyx,Ford Credit,60918,3449,599,36,1/4
-Explorer,273723,27,87,ST-Line,White,Onyx,Ford Credit,51593,4129,609,48,1/4
-Explorer,273646,27,108,ST-Line,Black,Onyx,Ford Credit,51628,4121,609,48,1/4
-Explorer,273724,27,89,ST-Line,Gray,Onyx,Ford Credit,51708,4142,609,48,1/4
-Explorer,273725,27,87,ST-Line,Red,Onyx,Ford Credit,51911,4127,609,48,1/4
-Explorer,273645,27,108,ST-Line,Gray,Onyx,Ford Credit,51999,4146,609,48,1/4
-Explorer,273722,27,103,ST-Line,White,Onyx,Ford Credit,52288,4177,619,48,1/4
-Explorer,263594,26,159,ST,Gray,Onyx,Ford Credit,60287,4182,619,48,1/4
-Explorer,263595,26,151,ST,Black,Onyx,Ford Credit,60287,4182,619,48,1/4
-Explorer,263476,26,283,ST,Blue,Onyx,Ford Credit,62387,4210,629,48,1/4
-Explorer,33F0292N,27,,Active,,,Ford Credit,50745,4265,639,48,1/4
-Explorer,33F0089N,27,62,Platinum,Black,Salt Crystal/Onyx,U.S. Bank,55840,3610,639,36,12/31
-Explorer,273642,27,110,Platinum,Gray,Mojave Dusk/Onyx,U.S. Bank,56387,3641,639,36,12/31
-Explorer,33F0268N,27,,Active,,,Ford Credit,52140,4353,649,48,1/4
-Explorer,33F0273N,27,,Platinum,,,U.S. Bank,56005,3682,649,36,12/31
-Explorer,273716,27,89,Platinum,Gray,Mojave Dusk/Onyx,U.S. Bank,56198,3656,649,36,12/31
-Explorer,33F0128N,27,56,Platinum,Blue,Salt Crystal/Onyx,U.S. Bank,56219,3675,649,36,12/31
-Explorer,33F0080N,27,66,Platinum,Gray,Mojave Dusk/Onyx,U.S. Bank,56312,3649,649,36,12/31
-Explorer,273718,27,77,Platinum,Red,Mojave Dusk/Onyx,U.S. Bank,56343,3653,649,36,12/31
-Explorer,260158,26,102,ST,Blue,Onyx,Ford Credit,61891,4307,649,48,1/4
-Explorer,33F0263N,27,,Active,,,Ford Credit,52535,4378,659,48,1/4
-Explorer,273715,27,103,Platinum,Black,Mojave Dusk/Onyx,U.S. Bank,56598,3720,659,36,12/31
-Explorer,33F0187N,27,53,Platinum,White,Salt Crystal/Onyx,U.S. Bank,56675,3691,659,36,12/31
-Explorer,33F0121N,27,52,Platinum,White,Salt Crystal/Onyx,U.S. Bank,57435,3753,669,36,12/31
-Explorer,33F0230N,27,34,ST,Red,Onyx W/Red Stitching,Ford Credit,57640,4531,689,48,1/4
-Explorer,273644,27,108,Tremor,White,Onyx W/Red Stitching,Ford Credit,60256,4600,699,48,1/4
-Explorer,33F0175N,27,56,Platinum,White,Mojave Dusk/Onyx,U.S. Bank,60609,3913,709,36,12/31
-Explorer,33F0297N,27,,Platinum,,,U.S. Bank,57400,4336,719,42,12/31
-Explorer,273719,27,90,Platinum,Black,Mojave Dusk/Onyx,U.S. Bank,60187,3941,719,36,12/31
-Explorer,273643,27,108,Platinum,Black,Salt Crystal/Onyx,U.S. Bank,60287,3953,719,36,12/31
-Explorer,273720,27,90,Platinum,White,Salt Crystal/Onyx,U.S. Bank,60598,3937,719,36,12/31
-Explorer,33F0143N,27,52,Platinum,Black,Mojave Dusk/Onyx,U.S. Bank,60622,3980,729,36,12/31
-Explorer,33F0146N,27,49,Platinum,White,Salt Crystal/Onyx,U.S. Bank,61051,3978,729,36,12/31
-Explorer,33F0002N,27,76,ST,White,Onyx,Ford Credit,61187,4721,729,48,1/4
-Explorer,33F0001N,27,76,ST,Black,Onyx W/Red Stitching,Ford Credit,61321,4721,729,48,1/4
-Explorer,273712,27,76,ST,Black,Onyx,Ford Credit,61393,4759,729,48,1/4
-Explorer,33F0049N,27,67,ST,White,Onyx,Ford Credit,61598,4759,729,48,1/4
-Explorer,33F0219N,27,39,ST,Gray,red,Ford Credit,61285,4768,739,48,1/4
-Explorer,33F0088N,27,62,ST,White,Onyx W/Red Stitching,Ford Credit,61730,4785,739,48,1/4
-Explorer,33F0087N,27,62,ST,Black,Onyx W/Red Stitching,Ford Credit,61778,4812,739,48,1/4
-Explorer,33F0208N,27,47,Platinum,Black,,U.S. Bank,61215,4064,749,36,12/31
-Explorer,33F0210N,27,45,ST,White,red,Ford Credit,62239,4831,749,48,1/4
-Explorer,273640,27,87,ST,Black,Onyx,Ford Credit,62198,4874,759,48,1/4
-Explorer,33F0216N,27,40,ST,Black,red,Ford Credit,62380,4865,759,48,1/4
-F-150,33F0162N,26,61,XLT,Gray,Black,Ford Credit,56951,3100,509,36,1/4
-F-150,33F0258N,27,,STX,,,U.S. Bank,50255,3136,519,36,12/31
-F-150,33F0227N,27,37,STX,Black,Stx 40 Con 40 Black,U.S. Bank,51491,3168,529,36,12/31
-F-150,33F0270N,27,,STX,,,U.S. Bank,52455,3163,529,36,12/31
-F-150,33F0168N,26,60,XLT,White,Black,Ford Credit,57651,3184,529,36,1/4
-F-150,260169,26,102,XLT,Black,Black,Ford Credit,59075,3206,539,36,1/4
-F-150,33F0170N,26,59,XLT,White,Black W/Medium Dark Slate,Ford Credit,53999,3951,579,48,1/4
-F-150,33F0150N,26,42,XLT,Black,Black,Ford Credit,60527,4041,589,48,1/4
-F-150,33F0179N,26,56,XLT,White,Black,Ford Credit,61095,3434,589,36,1/4
-F-150,33F0200N,26,48,XLT,Gray,,Ford Credit,60376,4051,599,48,1/4
-F-150,33F0167N,26,60,XLT,White,,Ford Credit,60590,4075,599,48,1/4
-F-150,33F0198N,26,49,XLT,Gray,Black,Ford Credit,61465,4064,599,48,1/4
-F-150,33F0059N,26,62,XLT,Red,Black,Ford Credit,61679,4071,599,48,1/4
-F-150,33F0004N,26,77,XLT,Black,Black,Ford Credit,61901,4084,599,48,1/4
-F-150,260186,26,119,XLT,Blue,Black,Ford Credit,63656,3452,599,36,1/4
-F-150,260170,26,102,XLT,Gray,Black,Ford Credit,63701,4190,619,48,1/4
-F-150,33F0228N,27,37,XLT,White,Sport 40 Console 40 Black,Ford Credit,54650,4286,639,48,1/4
-F-150,33F0245N,27,,XLT,,,Ford Credit,56260,4352,649,48,1/4
-F-150,260163,26,102,Lariat,Black,Black,Ford Credit,66269,4310,649,48,1/4
-F-150,263741,26,103,Lariat,Black,Black,Ford Credit,67565,3676,649,36,1/4
-F-150,33F0193N,27,52,XLT,Gray,,Ford Credit,60145,3714,659,36,1/4
-F-150,33F0068N,26,63,Lariat,Blue,Black/Gray,Ford Credit,66823,4363,659,48,1/4
-F-150,263771,26,76,Lariat,Black,Black,Ford Credit,67482,4375,659,48,1/4
-F-150,33F0086N,26,70,Lariat,Blue,Black,Ford Credit,67889,4399,659,48,1/4
-F-150,33F0063N,26,63,Lariat,Black,Black/Smoked Truffle,Ford Credit,67901,4397,659,48,1/4
-F-150,263676,26,108,Lariat,Black,Black,Ford Credit,69269,3712,659,36,1/4
-F-150,263746,26,90,Lariat,Black,Black,Ford Credit,71569,3723,659,36,1/4
-F-150,33F0152N,27,67,XLT,Beige,Black,Ford Credit,60203,4441,669,48,1/4
-F-150,33F0190N,27,52,XLT,White,,Ford Credit,60615,3733,669,36,1/4
-F-150,33F0147N,27,40,XLT,White,Black,Ford Credit,61115,3740,669,36,1/4
-F-150,33F0312N,26,,XLT,,,Ford Credit,64978,4442,669,48,1/4
-F-150,263742,26,103,Lariat,Gray,Black,Ford Credit,68061,4408,669,48,1/4
-F-150,263743,26,103,Lariat,Blue,Black,Ford Credit,68269,3732,669,36,1/4
-F-150,263744,26,103,Lariat,Black,Black,Ford Credit,69069,4454,669,48,1/4
-F-150,33F0207N,27,47,XLT,Blue,,Ford Credit,60645,4459,679,48,1/4
-F-150,33F0236N,27,31,XLT,Gray,Sport 40 Console 40 Black,Ford Credit,61365,3787,679,36,1/4
-F-150,33F0142N,26,69,Lariat,Black,Black,Ford Credit,67305,4485,679,48,1/4
-F-150,260167,26,102,Lariat,Red,Black,Ford Credit,67992,4481,679,48,1/4
-F-150,33F0226N,27,37,XLT,Black,Sport 40 Console 40 Black,Ford Credit,59515,4557,689,48,1/4
-F-150,33F0314N,27,,XLT,,,Ford Credit,61110,4511,689,48,1/4
-F-150,33F0244N,27,,XLT,,,Ford Credit,62014,4554,689,48,1/4
-F-150,33F0313N,26,,XLT,,,Ford Credit,66482,4527,689,48,1/4
-F-150,260168,26,102,Lariat,Red,Black,Ford Credit,68269,4514,689,48,1/4
-F-150,263675,26,90,Lariat,White,Black,Ford Credit,73169,3926,709,36,1/4
-F-150,33F0213N,26,40,Lariat,White,Black,Ford Credit,72921,4693,719,48,1/4
-F-150,33F0247N,26,,Lariat,,,Ford Credit,73102,4698,719,48,1/4
-F-150,33F0191N,27,52,Tremor,Beige,,Ford Credit,61390,4724,729,48,1/4
-F-150,33F0277N,27,,XLT,,,Ford Credit,62170,4722,729,48,1/4
-F-150,33F0271N,27,,XLT,,,Ford Credit,64455,4755,729,48,1/4
-F-150,33F0257N,27,,XLT,,,Ford Credit,64695,4770,739,48,1/4
-F-150,260146,26,102,Lariat,Red,Black,Ford Credit,74269,4771,739,48,1/4
-F-150,260148,26,102,Lariat,Red,Black,Ford Credit,74569,4806,739,48,1/4
-F-150,263729,26,103,Platinum,Gray,Gray,Ford Credit,75887,4799,739,48,1/4
-F-150,263730,26,90,Platinum,Black,Black,Ford Credit,78123,4087,749,36,1/4
-F-150,263394,26,266,Platinum,White,Gray,Ford Credit,78287,4936,769,48,1/4
-F-150,263397,26,175,Platinum,Black,Gray,Ford Credit,77887,5019,789,48,1/4
-F-150,33F0008N,26,67,Platinum,Black,Black,Ford Credit,78824,5050,789,48,1/4
-F-150,33F0064N,26,67,Platinum,Gray,Black,Ford Credit,79099,5067,789,48,1/4
-F-150,263775,26,74,Platinum,Black,Black,Ford Credit,80676,5053,789,48,1/4
-F-150,263436,26,257,Platinum,Blue,Black,Ford Credit,78969,5072,799,48,1/4
-F-150,263438,26,171,Platinum,Gray,Gray,Ford Credit,79569,5097,799,48,1/4
-F-150,33F0184N,27,53,Lariat,Gray,,Ford Credit,73158,5182,819,48,1/4
-F-150,33F0172N,27,56,Lariat,Black,,Ford Credit,72895,5222,829,48,1/4
-F-150,33F0069N,26,62,Platinum,Black,Smoked Truffle,Ford Credit,85008,5257,829,48,1/4
-F-150,33F0095N,26,40,Platinum,White,Smoked Truffle,Ford Credit,85489,5281,839,48,1/4
-F-150,33F0085N,26,70,Platinum,White,Smoked Truffle,Ford Credit,85987,5312,839,48,1/4
-F-150,33F0294N,27,,XLT,,,Ford Credit,68690,5391,859,48,1/4
-F-150,33F0291N,27,,Tremor,,,Ford Credit,69820,5423,859,48,1/4
-F-150,33F0255N,27,,Tremor,,,Ford Credit,73860,5404,859,48,1/4
-F-150,33F0293N,27,,XLT,,,Ford Credit,71185,5552,889,48,1/4
-F-150,33F0181N,27,55,Lariat,Blue,,Ford Credit,75225,5535,889,48,1/4
-F-150,33F0243N,27,,King Ranch,,,Ford Credit,75760,5552,889,48,1/4
-F-150,33F0256N,27,,Tremor,,,Ford Credit,78420,5673,909,48,1/4
-F-150,33F0276N,27,,Lariat,,,Ford Credit,80310,6081,989,48,1/4
-F-150,33F0154N,27,45,Raptor,Green,Black,Ford Credit,80406,6168,1009,48,1/4
-F-150,33F0158N,27,62,Raptor,Blue,Black,Ford Credit,83230,6506,1079,48,1/4
-F-150,33F0278N,27,,Raptor,,,Ford Credit,85800,6745,1119,48,1/4
-F-150,33F0153N,27,45,Raptor,Blue,Black,Ford Credit,91855,6928,1159,48,1/4
-F-150,33F0157N,27,42,Raptor,Red,Black,Ford Credit,92700,7029,1179,48,1/4
-F-150,33F0262N,27,,Raptor,,,Ford Credit,95290,7264,1229,48,1/4
-F-150,33F0254N,27,,Raptor,,,Ford Credit,95390,7276,1229,48,1/4
-F-250 Super Duty,33F0296N,27,,Lariat,,,U.S. Bank,81790,6390,1049,48,12/31
-Maverick,263655,26,108,Lobo Standard,Gray,Black Onyx,U.S. Bank,35969,2445,349,36,12/31
-Maverick,263652,26,108,XLT,Gray,Navy Pier/Aspen Gray,Ford Credit,33987,2490,359,36,1/4
-Maverick,33F0149N,26,40,XL,Black,Black Onyx/Dark Slate,Ford Credit,32919,2540,369,36,1/4
-Maverick,33F0144N,26,41,XL,White,Black Onyx/Dark Slate,Ford Credit,33236,2956,379,48,1/4
-Maverick,33F0196N,27,49,Lobo Standard,Green,,U.S. Bank,35565,2709,409,36,12/31
-Maverick,33F0108N,26,76,XLT,Black,Navy Pier/Aspen Gray,Ford Credit,36919,3152,419,48,1/4
-Maverick,263750,26,82,XLT,White,Navy Pier/Aspen Gray,Ford Credit,37269,3212,429,48,1/4
-Maverick,263748,26,81,XLT,Red,Navy Pier/Aspen Gray,Ford Credit,37908,3259,439,48,1/4
-Maverick,33F0107N,26,76,XLT,Red,Navy Pier/Aspen Gray,Ford Credit,38253,3290,449,48,1/4
-Maverick,33F0132N,26,45,Lobo High,Gray,Black Onyx,U.S. Bank,41543,3086,449,42,12/31
-Maverick,33F0082N,26,82,XLT,Gray,Black Onyx,Ford Credit,39278,3348,459,48,1/4
-Maverick,33F0075N,26,83,XLT,White,Black Onyx,Ford Credit,39398,3363,459,48,1/4
-Maverick,33F0074N,26,83,XLT,Black,Black Onyx,Ford Credit,39588,3366,459,48,1/4
-Maverick,33F0201N,27,48,XLT,White,,Ford Credit,36375,3420,469,48,1/4
-Maverick,33F0195N,27,51,XLT,Blue,Blue,Ford Credit,37520,3520,489,48,1/4
-Maverick,33F0310N,27,,XLT,,,Ford Credit,37500,3584,499,48,1/4
-Maverick,33F0137N,26,42,Lariat,Red,Smoked Truffle,Ford Credit,40997,3562,499,48,1/4
-Maverick,33F0225N,27,34,XLT,Gray,Blue,Ford Credit,38740,3613,509,48,1/4
-Maverick,33F0269N,26,,Lariat,,,Ford Credit,42542,3686,519,48,1/4
-Maverick,263751,26,101,Lariat,Black,Black Onyx,Ford Credit,42900,3667,519,48,1/4
-Maverick,33F0106N,26,40,Lariat,Gray,Black Onyx,Ford Credit,43298,3688,519,48,1/4
-Maverick,33F0083N,26,82,Lariat,Gray,Black Onyx,Ford Credit,43191,3694,529,48,1/4
-Maverick,263754,26,40,Lariat,Gray,Black Onyx,Ford Credit,43476,3702,529,48,1/4
-Maverick,33F0202N,27,48,Lariat,Blue,black,U.S. Bank,43675,3957,579,48,12/31
-Mustang,33F0189N,26,52,EcoBoost Premium,Gray,,Ford Credit,50998,4209,629,48,1/4
-Mustang,33F0013N,26,67,EcoBoost Premium,Black,Black Onyx,Ford Credit,51398,4221,629,48,1/4
-Mustang,263755,26,108,Dark Horse,Black,Black Onyx,Ally,140998,12523,2259,48,1/4
-Mustang Mach-E,263529,26,186,Select,White,Black Onyx,Ford Credit,46022,3964,579,48,1/4
-Mustang Mach-E,33F0177N,26,56,Select,Black,Black Onyx,Ford Credit,50598,4282,639,48,1/4
-Mustang Mach-E,33F0161N,26,61,Select,Green,,Ford Credit,52720,4451,669,48,1/4
-Mustang Mach-E,263843,26,108,Select,Black,Black Onyx,Ford Credit,53298,4476,679,48,1/4
-Mustang Mach-E,263321,26,299,Premium,Black,Black Onyx,Ford Credit,54798,4478,679,48,1/4
-Mustang Mach-E,263322,26,299,Premium,White,Black Onyx,Ford Credit,55908,4559,699,48,1/4
-Ranger,33F0249N,26,,XL,,,Ford Credit,39485,3024,389,48,1/4
-Ranger,33F0062N,26,66,XLT,Black,Ebony,Ford Credit,41199,3136,419,48,1/4
-Ranger,33F0206N,26,47,XLT,Black,,Ford Credit,42484,3209,429,48,1/4
-Ranger,33F0084N,26,60,XLT,Black,Ebony,Ford Credit,43199,2772,429,36,1/4
-Ranger,33F0166N,26,42,XLT,White,,Ford Credit,43559,3273,439,48,1/4
-Ranger,263648,26,90,XLT,Black,Ebony,Ford Credit,43987,3277,439,48,1/4
-Ranger,263599,26,126,XLT,White,Ebony,Ford Credit,44969,3328,449,48,1/4
-Ranger,263688,26,90,XLT,Gray,Ebony,Ford Credit,45169,3377,459,48,1/4
-Ranger,33F0076N,26,56,XLT,White,Ebony,Ford Credit,45278,3397,469,48,1/4
-Ranger,33F0248N,26,,XLT,,,Ford Credit,45669,3426,469,48,1/4
-Ranger,33F0215N,26,40,XLT,Gray,,Ford Credit,45862,3398,469,48,1/4
-Ranger,263649,26,77,XLT,White,Ebony,Ford Credit,47218,3470,479,48,1/4
-Ranger,33F0117N,26,56,XLT,White,Ebony,Ford Credit,48698,3550,499,48,1/4
-Ranger,33F0253N,26,,Lariat,,,Ford Credit,47890,3627,509,48,1/4
-Ranger,33F0251N,26,,Lariat,,,Ford Credit,48465,3673,519,48,1/4
-Ranger,33F0252N,26,,Lariat,,,Ford Credit,50906,3801,549,48,1/4
-Ranger,33F0156N,26,42,Lariat,Black,Ebony,Ford Credit,51966,3886,559,48,1/4
-Ranger,33F0178N,26,56,Lariat,Black,Ebony,Ford Credit,52617,3924,569,48,1/4
-Ranger,33F0235N,26,33,Lariat,Gray,Active-X Trimmed Ebony Interior Trim,Ford Credit,55492,4143,609,48,1/4
-Ranger,33F0250N,26,,Lariat,,,Ford Credit,56029,4156,619,48,1/4
+Miles,Model,Stock,Yr,Age,Trim,Ext,Int,Lender,Online,Due,Pmt,Mo,Ends
+7500,Bronco,260045,26,204,Big Bend,White,Dark Gray W/Black Onyx,U.S. Bank,43310,2386,329,36,12/31
+7500,Bronco,263418,26,303,Base,Gray,Dark Gray W/Black Onyx,U.S. Bank,42269,2687,359,42,12/31
+7500,Bronco,33F0139N,26,76,Big Bend,Gray,Black Onyx,U.S. Bank,47118,3025,439,42,12/31
+7500,Bronco,33F0103N,26,80,Big Bend,Black,Black Onyx,U.S. Bank,47299,3047,439,42,12/31
+7500,Bronco,33F0214N,26,43,Big Bend,Gray,Seats Black Onyx Interior,Ford Credit,47528,2825,439,36,1/4
+7500,Bronco,263657,26,113,Big Bend,Black,Black Onyx,U.S. Bank,48298,3168,469,42,12/31
+7500,Bronco,260142,26,111,Big Bend,White,Dark Space Gray,U.S. Bank,48757,3224,479,42,12/31
+7500,Bronco,263442,26,294,Base,White,Dark Gray W/Black Onyx,Ford Credit,48669,3584,499,48,1/4
+7500,Bronco,33F0123N,26,52,Outer Banks,White,Black Onyx,U.S. Bank,52652,3790,539,48,12/31
+7500,Bronco,263606,26,146,Big Bend,Black,Black Onyx,Ford Credit,52787,3756,539,48,1/4
+7500,Bronco,33F0133N,26,52,Outer Banks,Red,Black Onyx,U.S. Bank,53110,3818,549,48,12/31
+7500,Bronco,263379,26,136,Outer Banks,Red,Black Onyx,U.S. Bank,51887,3880,559,48,12/31
+7500,Bronco,33F0204N,26,50,Outer Banks,Gray,Trimmed Seats Black Onyx Interior,U.S. Bank,52789,3851,559,48,12/31
+7500,Bronco,33F0205N,26,50,Outer Banks,Beige,,U.S. Bank,53113,3890,559,48,12/31
+7500,Bronco,33F0119N,26,45,Outer Banks,White,Black Onyx,U.S. Bank,53517,3894,559,48,12/31
+7500,Bronco,263757,26,84,Outer Banks,Red,Black Onyx,U.S. Bank,54998,4015,589,48,12/31
+7500,Bronco,263603,26,136,Badlands,White,Black Onyx,U.S. Bank,62725,4412,669,48,12/31
+7500,Bronco,263509,26,248,Badlands,Blue,Black Onyx,U.S. Bank,63169,4462,679,48,12/31
+7500,Bronco,260141,26,149,Badlands,Black,Black Onyx,U.S. Bank,63812,4539,689,48,12/31
+7500,Bronco,263519,26,129,Outer Banks,Red,Black Onyx,Ford Credit,63687,4635,709,48,1/4
+7500,Bronco,263658,26,106,Badlands,Black,Black Onyx,U.S. Bank,64901,4669,719,48,12/31
+7500,Bronco,263761,26,84,Badlands,White,Black Onyx,U.S. Bank,65798,4777,739,48,12/31
+7500,Bronco,263609,26,129,Badlands,White,Black Onyx,Ford Credit,67684,4940,769,48,1/4
+7500,Bronco,263376,26,288,Badlands,Blue,Black Onyx,Ford Credit,68969,5024,789,48,1/4
+7500,Bronco,33F0309N,27,,Raptor,,,Ford Credit,87180,7423,1259,48,1/4
+7500,Bronco Sport,263330,26,303,Big Bend,Blue,Medium Lt Smoked Truffle,Ford Credit,31487,2350,329,36,1/4
+7500,Bronco Sport,263629,26,106,Big Bend,Gray,Medium Lt Smoked Truffle,Ford Credit,33540,2349,329,36,1/4
+7500,Bronco Sport,33F0101N,26,80,Big Bend,Black,Medium Lt Smoked Truffle,Ford Credit,33145,2470,359,36,1/4
+7500,Bronco Sport,263628,26,93,Big Bend,Gray,Medium Lt Smoked Truffle,Ford Credit,33698,2489,359,36,1/4
+7500,Bronco Sport,33F0073N,26,59,Big Bend,Gray,Medium Lt Smoked Truffle,Ford Credit,34415,2532,369,36,1/4
+7500,Bronco Sport,263630,26,93,Big Bend,Red,Medium Lt Smoked Truffle,Ford Credit,34887,2529,369,36,1/4
+7500,Bronco Sport,33F0109N,26,79,Big Bend,Gray,Medium Lt Smoked Truffle,Ford Credit,34040,2955,379,48,1/4
+7500,Bronco Sport,260121,26,181,Outer Banks,Blue,Ebony/Roast,U.S. Bank,36054,2559,379,36,12/31
+7500,Bronco Sport,263691,26,90,Big Bend,Gray,Medium Lt Smoked Truffle,Ford Credit,34898,3009,389,48,1/4
+7500,Bronco Sport,263692,26,85,Big Bend,Gray,Medium Light Smoked Truffle,Ford Credit,35195,2591,389,36,1/4
+7500,Bronco Sport,33F0090N,26,59,Big Bend,Red,Medium Lt Smoked Truffle,Ford Credit,35280,3024,389,48,1/4
+7500,Bronco Sport,33F0131N,26,48,Big Bend,Black,Medium Lt Smoked Truffle,Ford Credit,35348,3022,389,48,1/4
+7500,Bronco Sport,33F0093N,26,59,Outer Banks,Gray,Platinum Blue,U.S. Bank,36214,2629,389,36,12/31
+7500,Bronco Sport,263627,26,93,Big Bend,White,Ebony,Ford Credit,36148,2636,399,36,1/4
+7500,Bronco Sport,263626,26,107,Big Bend,Black,Ebony,Ford Credit,36398,2661,399,36,1/4
+7500,Bronco Sport,33F0060N,26,71,Outer Banks,White,Platinum Blue,U.S. Bank,35998,2693,409,36,12/31
+7500,Bronco Sport,263467,26,268,Outer Banks,Black,Platinum Blue,U.S. Bank,37247,2698,409,36,12/31
+7500,Bronco Sport,33F0113N,26,79,Outer Banks,Gray,Ebony/Roast,U.S. Bank,37688,2712,409,36,12/31
+7500,Bronco Sport,263577,26,155,Badlands,Black,Dark Space Gray,U.S. Bank,38969,2680,409,36,12/31
+7500,Bronco Sport,33F0224N,27,37,Big Bend,White,All Trim Smoked Truffle,U.S. Bank,33085,2958,419,42,12/31
+7500,Bronco Sport,263694,26,90,Big Bend,White,Medium Light Smoked Truffle,Ford Credit,36598,3143,419,48,1/4
+7500,Bronco Sport,263575,26,154,Big Bend,Gray,Ebony,Ford Credit,37998,3183,419,48,1/4
+7500,Bronco Sport,263625,26,121,Heritage,Gray,Navy Pier,Ford Credit,37587,3221,429,48,1/4
+7500,Bronco Sport,263693,26,85,Big Bend,Black,Bronze Fire W/Brz Stitch,Ford Credit,37998,3228,429,48,1/4
+7500,Bronco Sport,33F0174N,26,59,Outer Banks,Black,Ebony/Roast,U.S. Bank,38188,2774,429,36,12/31
+7500,Bronco Sport,33F0061N,26,71,Outer Banks,Gray,Platinum Blue,U.S. Bank,38424,2803,439,36,12/31
+7500,Bronco Sport,263700,26,93,Badlands,Black,Dark Space Gray,U.S. Bank,40241,2829,439,36,12/31
+7500,Bronco Sport,33F0091N,26,59,Badlands,Gray,Dark Space Gray,U.S. Bank,40302,2825,439,36,12/31
+7500,Bronco Sport,263623,26,111,Badlands,White,Dark Space Gray,U.S. Bank,40321,2826,439,36,12/31
+7500,Bronco Sport,263702,26,90,Badlands,White,Dark Space Gray,U.S. Bank,40331,2828,439,36,12/31
+7500,Bronco Sport,263576,26,155,Outer Banks,White,Ebony/Roast,Ford Credit,38941,3321,449,48,1/4
+7500,Bronco Sport,263624,26,121,Badlands,Black,Dark Space Gray,U.S. Bank,40587,2847,449,36,12/31
+7500,Bronco Sport,263631,26,93,Outer Banks,Black,Ebony/Roast,Ford Credit,39348,3351,459,48,1/4
+7500,Bronco Sport,33F0098N,26,59,Badlands,White,Dark Space Gray,U.S. Bank,41054,2905,459,36,12/31
+7500,Bronco Sport,33F0116N,26,45,Badlands,Red,Dark Space Gray,U.S. Bank,41089,2889,459,36,12/31
+7500,Bronco Sport,33F0012N,26,71,Badlands,Black,Dark Space Gray,U.S. Bank,41105,2908,459,36,12/31
+7500,Bronco Sport,263701,26,93,Badlands,Gray,Dark Space Gray,U.S. Bank,41298,2903,459,36,12/31
+7500,Bronco Sport,33F0130N,26,48,Badlands,Gray,Dark Space Gray,U.S. Bank,41317,2905,459,36,12/31
+7500,Bronco Sport,33F0246N,27,,Heritage,,,U.S. Bank,36975,3197,469,42,12/31
+7500,Bronco Sport,263698,26,77,Outer Banks,Black,Platinum Blue,U.S. Bank,39399,2924,469,36,12/31
+7500,Bronco Sport,33F0010N,26,71,Outer Banks,Red,Platinum Blue,Ford Credit,39648,3410,469,48,1/4
+7500,Bronco Sport,33F0176N,26,59,Badlands,Black,Dark Space Gray,U.S. Bank,41281,2921,469,36,12/31
+7500,Bronco Sport,33F0136N,26,48,Badlands,Orange,Dark Space Gray,U.S. Bank,41496,2927,469,36,12/31
+7500,Bronco Sport,33F0265N,27,,Big Bend,,,U.S. Bank,36480,3470,479,48,12/31
+7500,Bronco Sport,33F0011N,26,71,Outer Banks,Black,Platinum Blue,Ford Credit,40281,3458,479,48,1/4
+7500,Bronco Sport,263703,26,90,Badlands,Red,Dark Space Gray,U.S. Bank,41592,2964,479,36,12/31
+7500,Bronco Sport,33F0311N,27,,Outer Banks,,,U.S. Bank,36980,3504,489,48,12/31
+7500,Bronco Sport,33F0194N,27,55,Heritage,Black,,U.S. Bank,37820,3261,489,42,12/31
+7500,Bronco Sport,33F0221N,27,38,Heritage,Red,,U.S. Bank,38020,3279,489,42,12/31
+7500,Bronco Sport,33F0203N,27,51,Heritage,Black,,U.S. Bank,38470,3289,489,42,12/31
+7500,Bronco Sport,33F0169N,27,62,Heritage,Black,Navy Pier,U.S. Bank,38420,3298,499,42,12/31
+7500,Bronco Sport,33F0260N,27,,Heritage,,,U.S. Bank,38475,3606,509,48,12/31
+7500,Bronco Sport,33F0308N,27,,Heritage,,,U.S. Bank,38665,3619,509,48,12/31
+7500,Bronco Sport,33F0188N,27,56,Heritage,Blue,Navy Pier,U.S. Bank,39415,3359,509,42,12/31
+7500,Bronco Sport,33F0217N,27,43,Heritage,Blue,,U.S. Bank,40615,3763,539,48,12/31
+7500,Bronco Sport,33F0266N,27,,Outer Banks,,,U.S. Bank,41245,3794,549,48,12/31
+7500,Bronco Sport,33F0267N,27,,Outer Banks,,,U.S. Bank,41745,3831,549,48,12/31
+7500,Bronco Sport,33F0223N,27,37,Outer Banks,White,Ebony Brown,U.S. Bank,42915,3971,579,48,12/31
+7500,Expedition,273582,27,146,Active,Blue,Ultra Dark Space Gray,U.S. Bank,71587,5447,969,42,12/31
+7500,Expedition,33F0122N,27,55,Platinum,Gray,Black Onyx,U.S. Bank,77980,6580,1089,48,12/31
+7500,Expedition,260155,26,105,Platinum,Blue,Black Onyx,U.S. Bank,79487,6570,1089,48,12/31
+7500,Expedition,33F0100N,27,80,Platinum,Blue,Black Onyx,U.S. Bank,81890,6795,1129,48,12/31
+7500,Expedition,33F0066N,27,69,Platinum,Blue,Black Onyx,U.S. Bank,82898,6881,1149,48,12/31
+7500,Expedition,33F0129N,27,55,Platinum,Blue,Gray,U.S. Bank,84698,7097,1189,48,12/31
+7500,Expedition,270000,27,135,Platinum,Gray,Black Onyx,U.S. Bank,84987,7132,1199,48,12/31
+7500,Expedition,33F0287N,27,,Platinum,,,U.S. Bank,88300,7529,1279,48,12/31
+7500,Expedition MAX,33F0111N,27,79,Active,Gray,Ultra Dark Space Gray,U.S. Bank,77198,6473,1069,48,12/31
+7500,Expedition MAX,33F0295N,27,,Active,,,U.S. Bank,81285,6963,1169,48,12/31
+7500,Expedition MAX,33F0138N,27,76,Platinum,White,Black Onyx,U.S. Bank,84376,7011,1179,48,12/31
+7500,Expedition MAX,33F0231N,27,37,Platinum,Gray,Black Onyx,U.S. Bank,86369,7232,1219,48,12/31
+7500,Expedition MAX,273704,27,92,Platinum,White,Black Onyx,U.S. Bank,86813,7234,1219,48,12/31
+7500,Expedition MAX,33F0081N,27,63,Platinum,Black,Black Onyx,U.S. Bank,87445,7306,1229,48,12/31
+7500,Expedition MAX,33F0135N,27,48,Platinum,White,Black Onyx,U.S. Bank,88799,7422,1259,48,12/31
+7500,Expedition MAX,273581,27,162,Platinum,White,Mojave Dusk,U.S. Bank,92591,7874,1349,48,12/31
+7500,Expedition MAX,33F0261N,27,,Platinum,,,U.S. Bank,97925,8513,1469,48,12/31
+7500,Explorer,260162,26,105,ST-Line,Black,Onyx,Ford Credit,47387,2781,429,36,1/4
+7500,Explorer,263587,26,143,Active,Black,Dark Space Gray,Ford Credit,48987,2945,469,36,1/4
+7500,Explorer,273710,27,,Active,,,U.S. Bank,43798,2979,479,36,12/31
+7500,Explorer,263588,26,143,Active,White,Dark Space Gray,Ford Credit,49487,2976,479,36,1/4
+7500,Explorer,273637,27,113,Active,White,Ultra Dark Space Gray,U.S. Bank,45087,3036,489,36,12/31
+7500,Explorer,33F0289N,27,,Active,,,U.S. Bank,43905,3071,499,36,12/31
+7500,Explorer,33F0070N,27,69,Active,Red,Ultra Dark Space Gray,U.S. Bank,45407,3075,499,36,12/31
+7500,Explorer,33F0165N,27,63,Active,Gray,,U.S. Bank,45450,3105,509,36,12/31
+7500,Explorer,33F0071N,27,65,Active,White,Ultra Dark Space Gray,U.S. Bank,45609,3100,509,36,12/31
+7500,Explorer,33F0290N,27,,Active,,,U.S. Bank,44600,3123,519,36,12/31
+7500,Explorer,33F0264N,27,,Active,,,U.S. Bank,44854,3133,519,36,12/31
+7500,Explorer,33F0192N,27,55,Active,White,,U.S. Bank,44950,3127,519,36,12/31
+7500,Explorer,33F0160N,27,38,Active,Black,Ultra Dark Space Gray,U.S. Bank,45485,3127,519,36,12/31
+7500,Explorer,33F0096N,27,84,Active,Blue,Ultra Dark Space Gray,U.S. Bank,45635,3122,519,36,12/31
+7500,Explorer,33F0237N,27,34,Active,Black,Gray,U.S. Bank,46245,3179,529,36,12/31
+7500,Explorer,33F0180N,27,38,Active,White,Ultra Dark Space Gray,U.S. Bank,46513,3212,539,36,12/31
+7500,Explorer,33F0099N,27,80,Active,Black,Ultra Dark Space Gray,U.S. Bank,46640,3228,539,36,12/31
+7500,Explorer,273638,27,93,Active,Gray,Ultra Dark Space Gray,Ford Credit,47198,3786,539,48,1/4
+7500,Explorer,33F0120N,27,55,Active,Gray,Ultra Dark Space Gray,Ford Credit,47340,3861,559,48,1/4
+7500,Explorer,33F0292N,27,,Active,,,Ford Credit,47545,3885,559,48,1/4
+7500,Explorer,33F0185N,27,56,Active,Red,,Ford Credit,47815,3846,559,48,1/4
+7500,Explorer,33F0234N,27,36,ST-Line,Blue,W Perforated Inserts Onyx Interior,U.S. Bank,47830,3312,559,36,12/31
+7500,Explorer,33F0186N,27,38,Active,Black,,Ford Credit,47865,3883,559,48,1/4
+7500,Explorer,273639,27,93,Active,White,Ultra Dark Space Gray,Ford Credit,47874,3881,559,48,1/4
+7500,Explorer,33F0005N,27,77,Active,Black,Ultra Dark Space Gray,U.S. Bank,47511,3336,569,36,12/31
+7500,Explorer,33F0127N,27,55,Active,Gray,Ultra Dark Space Gray,Ford Credit,47995,3902,569,48,1/4
+7500,Explorer,33F0238N,27,34,Active,Blue,Gray,Ford Credit,48435,3930,569,48,1/4
+7500,Explorer,33F0263N,27,,Active,,,Ford Credit,49603,4030,589,48,1/4
+7500,Explorer,33F0259N,27,,Active,,,Ford Credit,49708,4037,589,48,1/4
+7500,Explorer,33F0072N,27,69,ST-Line,Black,Onyx,Ford Credit,50746,4027,589,48,1/4
+7500,Explorer,260177,26,139,Tremor,White,Onyx,Ford Credit,60287,4046,589,48,1/4
+7500,Explorer,273721,27,107,ST-Line,Black,Onyx,Ford Credit,50999,4069,599,48,1/4
+7500,Explorer,33F0134N,27,52,ST-Line,Gray,Onyx,Ford Credit,51335,4097,599,48,1/4
+7500,Explorer,33F0211N,27,48,ST-Line,Gray,,Ford Credit,51369,4078,599,48,1/4
+7500,Explorer,273647,27,111,ST-Line,White,Onyx,Ford Credit,51487,4082,599,48,1/4
+7500,Explorer,33F0079N,27,66,ST-Line,White,Onyx,Ford Credit,51511,4095,599,48,1/4
+7500,Explorer,33F0218N,27,43,ST-Line,Gray,,Ford Credit,51730,4093,599,48,1/4
+7500,Explorer,263471,26,281,ST,Gray,Onyx,Ford Credit,59687,4098,599,48,1/4
+7500,Explorer,263590,26,63,Tremor,White,Onyx,Ford Credit,60918,3449,599,36,1/4
+7500,Explorer,273723,27,90,ST-Line,White,Onyx,Ford Credit,51593,4129,609,48,1/4
+7500,Explorer,273646,27,111,ST-Line,Black,Onyx,Ford Credit,51628,4121,609,48,1/4
+7500,Explorer,273724,27,92,ST-Line,Gray,Onyx,Ford Credit,51708,4142,609,48,1/4
+7500,Explorer,273725,27,90,ST-Line,Red,Onyx,Ford Credit,51911,4127,609,48,1/4
+7500,Explorer,273645,27,111,ST-Line,Gray,Onyx,Ford Credit,51999,4146,609,48,1/4
+7500,Explorer,273722,27,106,ST-Line,White,Onyx,Ford Credit,52288,4177,619,48,1/4
+7500,Explorer,263594,26,162,ST,Gray,Onyx,Ford Credit,60287,4182,619,48,1/4
+7500,Explorer,263476,26,286,ST,Blue,Onyx,Ford Credit,62387,4210,629,48,1/4
+7500,Explorer,33F0089N,27,65,Platinum,Black,Salt Crystal/Onyx,U.S. Bank,55840,3610,639,36,12/31
+7500,Explorer,273642,27,113,Platinum,Gray,Mojave Dusk/Onyx,U.S. Bank,56387,3641,639,36,12/31
+7500,Explorer,33F0268N,27,,Active,,,Ford Credit,52140,4353,649,48,1/4
+7500,Explorer,33F0273N,27,,Platinum,,,U.S. Bank,56005,3682,649,36,12/31
+7500,Explorer,273716,27,92,Platinum,Gray,Mojave Dusk/Onyx,U.S. Bank,56198,3656,649,36,12/31
+7500,Explorer,33F0128N,27,59,Platinum,Blue,Salt Crystal/Onyx,U.S. Bank,56219,3675,649,36,12/31
+7500,Explorer,33F0080N,27,69,Platinum,Gray,Mojave Dusk/Onyx,U.S. Bank,56312,3649,649,36,12/31
+7500,Explorer,273718,27,80,Platinum,Red,Mojave Dusk/Onyx,U.S. Bank,56343,3653,649,36,12/31
+7500,Explorer,260158,26,105,ST,Blue,Onyx,Ford Credit,61891,4307,649,48,1/4
+7500,Explorer,273715,27,106,Platinum,Black,Mojave Dusk/Onyx,U.S. Bank,56598,3720,659,36,12/31
+7500,Explorer,33F0187N,27,56,Platinum,White,Salt Crystal/Onyx,U.S. Bank,56675,3691,659,36,12/31
+7500,Explorer,33F0121N,27,55,Platinum,White,Salt Crystal/Onyx,U.S. Bank,57435,3753,669,36,12/31
+7500,Explorer,33F0230N,27,37,ST,Red,Onyx W/Red Stitching,Ford Credit,57640,4531,689,48,1/4
+7500,Explorer,273644,27,111,Tremor,White,Onyx W/Red Stitching,Ford Credit,60256,4600,699,48,1/4
+7500,Explorer,33F0175N,27,59,Platinum,White,Mojave Dusk/Onyx,U.S. Bank,60609,3913,709,36,12/31
+7500,Explorer,273719,27,93,Platinum,Black,Mojave Dusk/Onyx,U.S. Bank,60187,3941,719,36,12/31
+7500,Explorer,273643,27,111,Platinum,Black,Salt Crystal/Onyx,U.S. Bank,60287,3953,719,36,12/31
+7500,Explorer,273720,27,93,Platinum,White,Salt Crystal/Onyx,U.S. Bank,60598,3937,719,36,12/31
+7500,Explorer,33F0143N,27,55,Platinum,Black,Mojave Dusk/Onyx,U.S. Bank,60622,3980,729,36,12/31
+7500,Explorer,33F0146N,27,52,Platinum,White,Salt Crystal/Onyx,U.S. Bank,61051,3978,729,36,12/31
+7500,Explorer,33F0002N,27,79,ST,White,Onyx,Ford Credit,61187,4721,729,48,1/4
+7500,Explorer,33F0001N,27,79,ST,Black,Onyx W/Red Stitching,Ford Credit,61321,4721,729,48,1/4
+7500,Explorer,273712,27,79,ST,Black,Onyx,Ford Credit,61393,4759,729,48,1/4
+7500,Explorer,33F0049N,27,70,ST,White,Onyx,Ford Credit,61598,4759,729,48,1/4
+7500,Explorer,33F0219N,27,42,ST,Gray,red,Ford Credit,61285,4768,739,48,1/4
+7500,Explorer,33F0088N,27,65,ST,White,Onyx W/Red Stitching,Ford Credit,61730,4785,739,48,1/4
+7500,Explorer,33F0087N,27,65,ST,Black,Onyx W/Red Stitching,Ford Credit,61778,4812,739,48,1/4
+7500,Explorer,33F0208N,27,50,Platinum,Black,,U.S. Bank,61215,4064,749,36,12/31
+7500,Explorer,33F0210N,27,48,ST,White,red,Ford Credit,62239,4831,749,48,1/4
+7500,Explorer,273640,27,90,ST,Black,Onyx,Ford Credit,62198,4874,759,48,1/4
+7500,Explorer,33F0216N,27,43,ST,Black,red,Ford Credit,62380,4865,759,48,1/4
+7500,F-150,33F0258N,27,,STX,,,U.S. Bank,50255,3136,519,36,12/31
+7500,F-150,33F0227N,27,40,STX,Black,Stx 40 Con 40 Black,U.S. Bank,51491,3168,529,36,12/31
+7500,F-150,33F0270N,27,,STX,,,U.S. Bank,52455,3163,529,36,12/31
+7500,F-150,33F0168N,26,63,XLT,White,Black,Ford Credit,57651,3184,529,36,1/4
+7500,F-150,260169,26,105,XLT,Black,Black,Ford Credit,59075,3206,539,36,1/4
+7500,F-150,33F0170N,26,62,XLT,White,Black W/Medium Dark Slate,Ford Credit,53999,3951,579,48,1/4
+7500,F-150,33F0150N,26,45,XLT,Black,Black,Ford Credit,60527,4041,589,48,1/4
+7500,F-150,33F0179N,26,59,XLT,White,Black,Ford Credit,61095,3434,589,36,1/4
+7500,F-150,33F0200N,26,51,XLT,Gray,,Ford Credit,60376,4051,599,48,1/4
+7500,F-150,33F0167N,26,63,XLT,White,,Ford Credit,60590,4075,599,48,1/4
+7500,F-150,33F0198N,26,52,XLT,Gray,Black,Ford Credit,61465,4064,599,48,1/4
+7500,F-150,33F0059N,26,65,XLT,Red,Black,Ford Credit,61679,4071,599,48,1/4
+7500,F-150,33F0004N,26,80,XLT,Black,Black,Ford Credit,61901,4084,599,48,1/4
+7500,F-150,260186,26,122,XLT,Blue,Black,Ford Credit,63656,3452,599,36,1/4
+7500,F-150,33F0313N,26,,XLT,,,Ford Credit,63482,4178,619,48,1/4
+7500,F-150,260170,26,105,XLT,Gray,Black,Ford Credit,63701,4190,619,48,1/4
+7500,F-150,33F0228N,27,40,XLT,White,Sport 40 Console 40 Black,Ford Credit,54650,4286,639,48,1/4
+7500,F-150,33F0245N,27,,XLT,,,Ford Credit,56260,4352,649,48,1/4
+7500,F-150,260163,26,105,Lariat,Black,Black,Ford Credit,66269,4310,649,48,1/4
+7500,F-150,263741,26,106,Lariat,Black,Black,Ford Credit,67565,3676,649,36,1/4
+7500,F-150,33F0193N,27,55,XLT,Gray,,Ford Credit,60145,3714,659,36,1/4
+7500,F-150,33F0068N,26,66,Lariat,Blue,Black/Gray,Ford Credit,66823,4363,659,48,1/4
+7500,F-150,263771,26,79,Lariat,Black,Black,Ford Credit,67482,4375,659,48,1/4
+7500,F-150,33F0086N,26,73,Lariat,Blue,Black,Ford Credit,67889,4399,659,48,1/4
+7500,F-150,33F0063N,26,66,Lariat,Black,Black/Smoked Truffle,Ford Credit,67901,4397,659,48,1/4
+7500,F-150,263676,26,111,Lariat,Black,Black,Ford Credit,69269,3712,659,36,1/4
+7500,F-150,263746,26,93,Lariat,Black,Black,Ford Credit,71569,3723,659,36,1/4
+7500,F-150,33F0152N,27,70,XLT,Beige,Black,Ford Credit,60203,4441,669,48,1/4
+7500,F-150,33F0190N,27,55,XLT,White,,Ford Credit,60615,3733,669,36,1/4
+7500,F-150,33F0147N,27,43,XLT,White,Black,Ford Credit,61115,3740,669,36,1/4
+7500,F-150,263742,26,106,Lariat,Gray,Black,Ford Credit,68061,4408,669,48,1/4
+7500,F-150,263744,26,106,Lariat,Black,Black,Ford Credit,69069,4454,669,48,1/4
+7500,F-150,33F0207N,27,50,XLT,Blue,,Ford Credit,60645,4459,679,48,1/4
+7500,F-150,33F0236N,27,34,XLT,Gray,Sport 40 Console 40 Black,Ford Credit,61365,3787,679,36,1/4
+7500,F-150,33F0142N,26,72,Lariat,Black,Black,Ford Credit,67305,4485,679,48,1/4
+7500,F-150,260167,26,105,Lariat,Red,Black,Ford Credit,67992,4481,679,48,1/4
+7500,F-150,33F0226N,27,40,XLT,Black,Sport 40 Console 40 Black,Ford Credit,59515,4557,689,48,1/4
+7500,F-150,33F0314N,27,,XLT,,,Ford Credit,61110,4511,689,48,1/4
+7500,F-150,33F0244N,27,,XLT,,,Ford Credit,62014,4554,689,48,1/4
+7500,F-150,260168,26,105,Lariat,Red,Black,Ford Credit,68269,4514,689,48,1/4
+7500,F-150,263675,26,93,Lariat,White,Black,Ford Credit,73169,3926,709,36,1/4
+7500,F-150,33F0247N,26,,Lariat,,,Ford Credit,73102,4698,719,48,1/4
+7500,F-150,33F0191N,27,55,Tremor,Beige,,Ford Credit,61390,4724,729,48,1/4
+7500,F-150,33F0277N,27,,XLT,,,Ford Credit,62170,4722,729,48,1/4
+7500,F-150,33F0271N,27,,XLT,,,Ford Credit,64455,4755,729,48,1/4
+7500,F-150,33F0257N,27,,XLT,,,Ford Credit,64695,4770,739,48,1/4
+7500,F-150,260146,26,105,Lariat,Red,Black,Ford Credit,74269,4771,739,48,1/4
+7500,F-150,260148,26,105,Lariat,Red,Black,Ford Credit,74569,4806,739,48,1/4
+7500,F-150,263729,26,106,Platinum,Gray,Gray,Ford Credit,75887,4799,739,48,1/4
+7500,F-150,263730,26,93,Platinum,Black,Black,Ford Credit,78123,4087,749,36,1/4
+7500,F-150,263394,26,269,Platinum,White,Gray,Ford Credit,78287,4936,769,48,1/4
+7500,F-150,263397,26,178,Platinum,Black,Gray,Ford Credit,77887,5019,789,48,1/4
+7500,F-150,33F0008N,26,70,Platinum,Black,Black,Ford Credit,78824,5050,789,48,1/4
+7500,F-150,33F0064N,26,70,Platinum,Gray,Black,Ford Credit,79099,5067,789,48,1/4
+7500,F-150,263775,26,77,Platinum,Black,Black,Ford Credit,80676,5053,789,48,1/4
+7500,F-150,263436,26,260,Platinum,Blue,Black,Ford Credit,78969,5072,799,48,1/4
+7500,F-150,263438,26,174,Platinum,Gray,Gray,Ford Credit,79569,5097,799,48,1/4
+7500,F-150,33F0184N,27,56,Lariat,Gray,,Ford Credit,73158,5182,819,48,1/4
+7500,F-150,33F0172N,27,59,Lariat,Black,,Ford Credit,72895,5222,829,48,1/4
+7500,F-150,33F0069N,26,65,Platinum,Black,Smoked Truffle,Ford Credit,85008,5257,829,48,1/4
+7500,F-150,33F0095N,26,43,Platinum,White,Smoked Truffle,Ford Credit,85489,5281,839,48,1/4
+7500,F-150,33F0085N,26,73,Platinum,White,Smoked Truffle,Ford Credit,85987,5312,839,48,1/4
+7500,F-150,33F0294N,27,,XLT,,,Ford Credit,68690,5391,859,48,1/4
+7500,F-150,33F0291N,27,,Tremor,,,Ford Credit,69820,5423,859,48,1/4
+7500,F-150,33F0255N,27,,Tremor,,,Ford Credit,73860,5404,859,48,1/4
+7500,F-150,33F0293N,27,,XLT,,,Ford Credit,71185,5552,889,48,1/4
+7500,F-150,33F0181N,27,58,Lariat,Blue,,Ford Credit,75225,5535,889,48,1/4
+7500,F-150,33F0243N,27,,King Ranch,,,Ford Credit,75760,5552,889,48,1/4
+7500,F-150,33F0256N,27,,Tremor,,,Ford Credit,78420,5673,909,48,1/4
+7500,F-150,33F0276N,27,,Lariat,,,Ford Credit,80310,6081,989,48,1/4
+7500,F-150,33F0154N,27,48,Raptor,Green,Black,Ford Credit,80406,6168,1009,48,1/4
+7500,F-150,33F0158N,27,65,Raptor,Blue,Black,Ford Credit,83230,6506,1079,48,1/4
+7500,F-150,33F0278N,27,,Raptor,,,Ford Credit,85800,6745,1119,48,1/4
+7500,F-150,33F0153N,27,48,Raptor,Blue,Black,Ford Credit,91855,6928,1159,48,1/4
+7500,F-150,33F0157N,27,45,Raptor,Red,Black,Ford Credit,92700,7029,1179,48,1/4
+7500,F-150,33F0262N,27,,Raptor,,,Ford Credit,95290,7264,1229,48,1/4
+7500,F-150,33F0254N,27,,Raptor,,,Ford Credit,95390,7276,1229,48,1/4
+7500,F-250 Super Duty,33F0296N,27,,Lariat,,,U.S. Bank,81790,6390,1049,48,12/31
+7500,Maverick,263655,26,111,Lobo Standard,Gray,Black Onyx,U.S. Bank,35969,2445,349,36,12/31
+7500,Maverick,263652,26,111,XLT,Gray,Navy Pier/Aspen Gray,Ford Credit,33987,2490,359,36,1/4
+7500,Maverick,33F0149N,26,43,XL,Black,Black Onyx/Dark Slate,Ford Credit,32919,2540,369,36,1/4
+7500,Maverick,33F0144N,26,44,XL,White,Black Onyx/Dark Slate,Ford Credit,33236,2956,379,48,1/4
+7500,Maverick,33F0196N,27,52,Lobo Standard,Green,,U.S. Bank,35565,2709,409,36,12/31
+7500,Maverick,33F0108N,26,79,XLT,Black,Navy Pier/Aspen Gray,Ford Credit,36919,3152,419,48,1/4
+7500,Maverick,263750,26,85,XLT,White,Navy Pier/Aspen Gray,Ford Credit,37269,3212,429,48,1/4
+7500,Maverick,263748,26,84,XLT,Red,Navy Pier/Aspen Gray,Ford Credit,37908,3259,439,48,1/4
+7500,Maverick,33F0107N,26,79,XLT,Red,Navy Pier/Aspen Gray,Ford Credit,38253,3290,449,48,1/4
+7500,Maverick,33F0132N,26,48,Lobo High,Gray,Black Onyx,U.S. Bank,41543,3086,449,42,12/31
+7500,Maverick,33F0082N,26,85,XLT,Gray,Black Onyx,Ford Credit,39278,3348,459,48,1/4
+7500,Maverick,33F0075N,26,86,XLT,White,Black Onyx,Ford Credit,39398,3363,459,48,1/4
+7500,Maverick,33F0074N,26,86,XLT,Black,Black Onyx,Ford Credit,39588,3366,459,48,1/4
+7500,Maverick,33F0201N,27,51,XLT,White,,Ford Credit,36375,3420,469,48,1/4
+7500,Maverick,33F0195N,27,54,XLT,Blue,Blue,Ford Credit,37520,3520,489,48,1/4
+7500,Maverick,33F0310N,27,,XLT,,,Ford Credit,37500,3584,499,48,1/4
+7500,Maverick,33F0137N,26,45,Lariat,Red,Smoked Truffle,Ford Credit,40997,3562,499,48,1/4
+7500,Maverick,33F0225N,27,37,XLT,Gray,Blue,Ford Credit,38740,3613,509,48,1/4
+7500,Maverick,33F0269N,26,,Lariat,,,Ford Credit,42542,3686,519,48,1/4
+7500,Maverick,263751,26,104,Lariat,Black,Black Onyx,Ford Credit,42900,3667,519,48,1/4
+7500,Maverick,33F0106N,26,43,Lariat,Gray,Black Onyx,Ford Credit,43298,3688,519,48,1/4
+7500,Maverick,33F0083N,26,85,Lariat,Gray,Black Onyx,Ford Credit,43191,3694,529,48,1/4
+7500,Maverick,263754,26,43,Lariat,Gray,Black Onyx,Ford Credit,43476,3702,529,48,1/4
+7500,Maverick,33F0202N,27,51,Lariat,Blue,black,U.S. Bank,43675,3957,579,48,12/31
+7500,Mustang,33F0189N,26,55,EcoBoost Premium,Gray,,Ford Credit,50998,4209,629,48,1/4
+7500,Mustang,33F0013N,26,70,EcoBoost Premium,Black,Black Onyx,Ford Credit,51398,4221,629,48,1/4
+7500,Mustang,263755,26,111,Dark Horse,Black,Black Onyx,Ally,140998,12523,2259,48,1/4
+7500,Mustang Mach-E,263529,26,189,Select,White,Black Onyx,Ford Credit,46022,3964,579,48,1/4
+7500,Mustang Mach-E,33F0177N,26,59,Select,Black,Black Onyx,Ford Credit,50598,4282,639,48,1/4
+7500,Mustang Mach-E,33F0161N,26,64,Select,Green,,Ford Credit,52720,4451,669,48,1/4
+7500,Mustang Mach-E,263843,26,111,Select,Black,Black Onyx,Ford Credit,53298,4476,679,48,1/4
+7500,Mustang Mach-E,263321,26,302,Premium,Black,Black Onyx,Ford Credit,54798,4478,679,48,1/4
+7500,Mustang Mach-E,263322,26,302,Premium,White,Black Onyx,Ford Credit,55908,4559,699,48,1/4
+7500,Ranger,33F0249N,26,,XL,,,Ford Credit,39485,3024,389,48,1/4
+7500,Ranger,33F0062N,26,69,XLT,Black,Ebony,Ford Credit,41199,3136,419,48,1/4
+7500,Ranger,33F0206N,26,50,XLT,Black,,Ford Credit,42484,3209,429,48,1/4
+7500,Ranger,33F0084N,26,63,XLT,Black,Ebony,Ford Credit,43199,2772,429,36,1/4
+7500,Ranger,33F0166N,26,45,XLT,White,,Ford Credit,43559,3273,439,48,1/4
+7500,Ranger,263648,26,93,XLT,Black,Ebony,Ford Credit,43987,3277,439,48,1/4
+7500,Ranger,263599,26,129,XLT,White,Ebony,Ford Credit,44969,3328,449,48,1/4
+7500,Ranger,263688,26,93,XLT,Gray,Ebony,Ford Credit,45169,3377,459,48,1/4
+7500,Ranger,33F0076N,26,59,XLT,White,Ebony,Ford Credit,45278,3397,469,48,1/4
+7500,Ranger,33F0248N,26,,XLT,,,Ford Credit,45669,3426,469,48,1/4
+7500,Ranger,33F0215N,26,43,XLT,Gray,,Ford Credit,45862,3398,469,48,1/4
+7500,Ranger,263649,26,80,XLT,White,Ebony,Ford Credit,47218,3470,479,48,1/4
+7500,Ranger,33F0117N,26,59,XLT,White,Ebony,Ford Credit,48698,3550,499,48,1/4
+7500,Ranger,33F0253N,26,,Lariat,,,Ford Credit,47890,3627,509,48,1/4
+7500,Ranger,33F0251N,26,,Lariat,,,Ford Credit,48465,3673,519,48,1/4
+7500,Ranger,33F0252N,26,,Lariat,,,Ford Credit,50906,3801,549,48,1/4
+7500,Ranger,33F0156N,26,45,Lariat,Black,Ebony,Ford Credit,51966,3886,559,48,1/4
+7500,Ranger,33F0235N,26,36,Lariat,Gray,Active-X Trimmed Ebony Interior Trim,Ford Credit,55492,4143,609,48,1/4
+7500,Ranger,33F0250N,26,,Lariat,,,Ford Credit,56029,4156,619,48,1/4
+10000,Bronco,260045,26,204,Big Bend,White,Dark Gray W/Black Onyx,U.S. Bank,43310,2655,359,42,12/31
+10000,Bronco,263418,26,303,Base,Gray,Dark Gray W/Black Onyx,U.S. Bank,42269,2774,379,42,12/31
+10000,Bronco,33F0139N,26,76,Big Bend,Gray,Black Onyx,U.S. Bank,47118,3118,459,42,12/31
+10000,Bronco,33F0103N,26,80,Big Bend,Black,Black Onyx,U.S. Bank,47299,3140,459,42,12/31
+10000,Bronco,33F0214N,26,43,Big Bend,Gray,Seats Black Onyx Interior,U.S. Bank,47528,3167,469,42,12/31
+10000,Bronco,263657,26,113,Big Bend,Black,Black Onyx,U.S. Bank,48298,3261,489,42,12/31
+10000,Bronco,260142,26,111,Big Bend,White,Dark Space Gray,U.S. Bank,48757,3565,499,48,12/31
+10000,Bronco,33F0123N,26,52,Outer Banks,White,Black Onyx,U.S. Bank,52652,3895,559,48,12/31
+10000,Bronco,33F0133N,26,52,Outer Banks,Red,Black Onyx,U.S. Bank,53110,3924,569,48,12/31
+10000,Bronco,263379,26,136,Outer Banks,Red,Black Onyx,U.S. Bank,51887,3978,579,48,12/31
+10000,Bronco,33F0204N,26,50,Outer Banks,Gray,Trimmed Seats Black Onyx Interior,U.S. Bank,52789,3954,579,48,12/31
+10000,Bronco,33F0205N,26,50,Outer Banks,Beige,,U.S. Bank,53113,3993,579,48,12/31
+10000,Bronco,33F0119N,26,45,Outer Banks,White,Black Onyx,U.S. Bank,53517,3999,589,48,12/31
+10000,Bronco,263757,26,84,Outer Banks,Red,Black Onyx,U.S. Bank,54998,4121,609,48,12/31
+10000,Bronco,263603,26,136,Badlands,White,Black Onyx,U.S. Bank,62725,4534,689,48,12/31
+10000,Bronco,263509,26,248,Badlands,Blue,Black Onyx,U.S. Bank,63169,4584,699,48,12/31
+10000,Bronco,260141,26,149,Badlands,Black,Black Onyx,U.S. Bank,63812,4661,719,48,12/31
+10000,Bronco,263658,26,106,Badlands,Black,Black Onyx,U.S. Bank,64901,4792,739,48,12/31
+10000,Bronco,263761,26,84,Badlands,White,Black Onyx,U.S. Bank,65798,4899,759,48,12/31
+10000,Bronco Sport,260121,26,181,Outer Banks,Blue,Ebony/Roast,U.S. Bank,36054,2640,399,36,12/31
+10000,Bronco Sport,33F0093N,26,59,Outer Banks,Gray,Platinum Blue,U.S. Bank,36214,2709,409,36,12/31
+10000,Bronco Sport,263467,26,268,Outer Banks,Black,Platinum Blue,U.S. Bank,37247,2740,419,36,12/31
+10000,Bronco Sport,263577,26,155,Badlands,Black,Dark Space Gray,U.S. Bank,38969,2724,419,36,12/31
+10000,Bronco Sport,33F0060N,26,71,Outer Banks,White,Platinum Blue,U.S. Bank,35998,2769,429,36,12/31
+10000,Bronco Sport,33F0224N,27,37,Big Bend,White,All Trim Smoked Truffle,U.S. Bank,33085,3024,439,42,12/31
+10000,Bronco Sport,33F0113N,26,79,Outer Banks,Gray,Ebony/Roast,U.S. Bank,37688,2794,439,36,12/31
+10000,Bronco Sport,33F0174N,26,59,Outer Banks,Black,Ebony/Roast,U.S. Bank,38188,2856,449,36,12/31
+10000,Bronco Sport,33F0061N,26,71,Outer Banks,Gray,Platinum Blue,U.S. Bank,38424,2886,459,36,12/31
+10000,Bronco Sport,33F0091N,26,59,Badlands,Gray,Dark Space Gray,U.S. Bank,40302,2913,459,36,12/31
+10000,Bronco Sport,263623,26,111,Badlands,White,Dark Space Gray,U.S. Bank,40321,2914,459,36,12/31
+10000,Bronco Sport,263702,26,90,Badlands,White,Dark Space Gray,U.S. Bank,40331,2916,459,36,12/31
+10000,Bronco Sport,263576,26,155,Outer Banks,White,Ebony/Roast,Ally,38941,3054,469,39,1/4
+10000,Bronco Sport,263700,26,93,Badlands,Black,Dark Space Gray,U.S. Bank,40241,2917,469,36,12/31
+10000,Bronco Sport,263624,26,121,Badlands,Black,Dark Space Gray,U.S. Bank,40587,2935,469,36,12/31
+10000,Bronco Sport,263698,26,77,Outer Banks,Black,Platinum Blue,U.S. Bank,39399,3241,479,42,12/31
+10000,Bronco Sport,33F0098N,26,59,Badlands,White,Dark Space Gray,U.S. Bank,41054,2993,479,36,12/31
+10000,Bronco Sport,33F0116N,26,45,Badlands,Red,Dark Space Gray,U.S. Bank,41089,2978,479,36,12/31
+10000,Bronco Sport,33F0012N,26,71,Badlands,Black,Dark Space Gray,U.S. Bank,41105,2997,479,36,12/31
+10000,Bronco Sport,263701,26,93,Badlands,Gray,Dark Space Gray,U.S. Bank,41298,2992,479,36,12/31
+10000,Bronco Sport,33F0130N,26,48,Badlands,Gray,Dark Space Gray,U.S. Bank,41317,2994,479,36,12/31
+10000,Bronco Sport,33F0265N,27,,Big Bend,,,U.S. Bank,36480,3537,489,48,12/31
+10000,Bronco Sport,33F0246N,27,,Heritage,,,U.S. Bank,36975,3270,489,42,12/31
+10000,Bronco Sport,33F0010N,26,71,Outer Banks,Red,Platinum Blue,U.S. Bank,39648,3271,489,42,12/31
+10000,Bronco Sport,33F0176N,26,59,Badlands,Black,Dark Space Gray,U.S. Bank,41281,3009,489,36,12/31
+10000,Bronco Sport,33F0136N,26,48,Badlands,Orange,Dark Space Gray,U.S. Bank,41496,3017,489,36,12/31
+10000,Bronco Sport,33F0311N,27,,Outer Banks,,,U.S. Bank,36980,3572,499,48,12/31
+10000,Bronco Sport,263703,26,90,Badlands,Red,Dark Space Gray,U.S. Bank,41592,3053,499,36,12/31
+10000,Bronco Sport,33F0194N,27,55,Heritage,Black,,U.S. Bank,37820,3591,509,48,12/31
+10000,Bronco Sport,33F0221N,27,38,Heritage,Red,,U.S. Bank,38020,3610,509,48,12/31
+10000,Bronco Sport,33F0169N,27,62,Heritage,Black,Navy Pier,U.S. Bank,38420,3633,509,48,12/31
+10000,Bronco Sport,33F0203N,27,51,Heritage,Black,,U.S. Bank,38470,3365,509,42,12/31
+10000,Bronco Sport,33F0260N,27,,Heritage,,,U.S. Bank,38475,3677,519,48,12/31
+10000,Bronco Sport,33F0308N,27,,Heritage,,,U.S. Bank,38665,3690,519,48,12/31
+10000,Bronco Sport,33F0188N,27,56,Heritage,Blue,Navy Pier,U.S. Bank,39415,3703,529,48,12/31
+10000,Bronco Sport,33F0217N,27,43,Heritage,Blue,,U.S. Bank,40615,3837,549,48,12/31
+10000,Bronco Sport,33F0266N,27,,Outer Banks,,,U.S. Bank,41245,3871,559,48,12/31
+10000,Bronco Sport,33F0267N,27,,Outer Banks,,,U.S. Bank,41745,3908,569,48,12/31
+10000,Bronco Sport,33F0223N,27,37,Outer Banks,White,Ebony Brown,U.S. Bank,42915,4048,589,48,12/31
+10000,Expedition,273582,27,146,Active,Blue,Ultra Dark Space Gray,U.S. Bank,71587,6091,999,48,12/31
+10000,Expedition,33F0122N,27,55,Platinum,Gray,Black Onyx,U.S. Bank,77980,6730,1119,48,12/31
+10000,Expedition,260155,26,105,Platinum,Blue,Black Onyx,U.S. Bank,79487,6724,1119,48,12/31
+10000,Expedition,33F0100N,27,80,Platinum,Blue,Black Onyx,U.S. Bank,81890,6955,1169,48,12/31
+10000,Expedition,33F0066N,27,69,Platinum,Blue,Black Onyx,U.S. Bank,82898,7042,1179,48,12/31
+10000,Expedition,33F0129N,27,55,Platinum,Blue,Gray,U.S. Bank,84698,7258,1229,48,12/31
+10000,Expedition,270000,27,135,Platinum,Gray,Black Onyx,Ally,84987,6351,1229,39,1/4
+10000,Expedition,33F0287N,27,,Platinum,,,U.S. Bank,88300,7689,1309,48,12/31
+10000,Expedition MAX,33F0111N,27,79,Active,Gray,Ultra Dark Space Gray,U.S. Bank,77198,6620,1099,48,12/31
+10000,Expedition MAX,33F0295N,27,,Active,,,U.S. Bank,81285,7110,1199,48,12/31
+10000,Expedition MAX,33F0138N,27,76,Platinum,White,Black Onyx,U.S. Bank,84376,7177,1209,48,12/31
+10000,Expedition MAX,33F0231N,27,37,Platinum,Gray,Black Onyx,U.S. Bank,86369,7398,1249,48,12/31
+10000,Expedition MAX,273704,27,92,Platinum,White,Black Onyx,U.S. Bank,86813,7402,1249,48,12/31
+10000,Expedition MAX,33F0135N,27,48,Platinum,White,Black Onyx,U.S. Bank,88799,7593,1289,48,12/31
+10000,Expedition MAX,33F0081N,27,63,Platinum,Black,Black Onyx,U.S. Bank,87445,7643,1299,48,12/31
+10000,Expedition MAX,273581,27,162,Platinum,White,Mojave Dusk,Ally,92591,8036,1379,48,1/4
+10000,Expedition MAX,33F0261N,27,,Platinum,,,U.S. Bank,97925,8684,1509,48,12/31
+10000,Explorer,273710,27,,Active,,,U.S. Bank,43798,3075,499,36,12/31
+10000,Explorer,273637,27,113,Active,White,Ultra Dark Space Gray,U.S. Bank,45087,3135,519,36,12/31
+10000,Explorer,33F0289N,27,,Active,,,U.S. Bank,43905,3165,529,36,12/31
+10000,Explorer,33F0070N,27,69,Active,Red,Ultra Dark Space Gray,U.S. Bank,45407,3174,529,36,12/31
+10000,Explorer,33F0071N,27,65,Active,White,Ultra Dark Space Gray,U.S. Bank,45609,3199,529,36,12/31
+10000,Explorer,33F0290N,27,,Active,,,U.S. Bank,44600,3217,539,36,12/31
+10000,Explorer,33F0264N,27,,Active,,,U.S. Bank,44854,3228,539,36,12/31
+10000,Explorer,33F0192N,27,55,Active,White,,U.S. Bank,44950,3223,539,36,12/31
+10000,Explorer,33F0165N,27,63,Active,Gray,,U.S. Bank,45450,3203,539,36,12/31
+10000,Explorer,33F0160N,27,38,Active,Black,Ultra Dark Space Gray,U.S. Bank,45485,3225,539,36,12/31
+10000,Explorer,33F0096N,27,84,Active,Blue,Ultra Dark Space Gray,U.S. Bank,45635,3220,539,36,12/31
+10000,Explorer,33F0237N,27,34,Active,Black,Gray,U.S. Bank,46245,3278,549,36,12/31
+10000,Explorer,33F0180N,27,38,Active,White,Ultra Dark Space Gray,U.S. Bank,46513,3311,559,36,12/31
+10000,Explorer,33F0099N,27,80,Active,Black,Ultra Dark Space Gray,U.S. Bank,46640,3327,569,36,12/31
+10000,Explorer,33F0005N,27,77,Active,Black,Ultra Dark Space Gray,U.S. Bank,47511,3724,589,42,12/31
+10000,Explorer,33F0234N,27,36,ST-Line,Blue,W Perforated Inserts Onyx Interior,U.S. Bank,47830,3413,589,36,12/31
+10000,Explorer,33F0089N,27,65,Platinum,Black,Salt Crystal/Onyx,U.S. Bank,55840,3733,669,36,12/31
+10000,Explorer,273642,27,113,Platinum,Gray,Mojave Dusk/Onyx,U.S. Bank,56387,3765,669,36,12/31
+10000,Explorer,33F0273N,27,,Platinum,,,U.S. Bank,56005,3803,679,36,12/31
+10000,Explorer,273716,27,92,Platinum,Gray,Mojave Dusk/Onyx,U.S. Bank,56198,3779,679,36,12/31
+10000,Explorer,33F0128N,27,59,Platinum,Blue,Salt Crystal/Onyx,U.S. Bank,56219,3797,679,36,12/31
+10000,Explorer,33F0080N,27,69,Platinum,Gray,Mojave Dusk/Onyx,U.S. Bank,56312,3772,679,36,12/31
+10000,Explorer,273718,27,80,Platinum,Red,Mojave Dusk/Onyx,U.S. Bank,56343,3777,679,36,12/31
+10000,Explorer,273715,27,106,Platinum,Black,Mojave Dusk/Onyx,U.S. Bank,56598,3842,689,36,12/31
+10000,Explorer,33F0187N,27,56,Platinum,White,Salt Crystal/Onyx,U.S. Bank,56675,3814,689,36,12/31
+10000,Explorer,33F0121N,27,55,Platinum,White,Salt Crystal/Onyx,U.S. Bank,57435,3877,699,36,12/31
+10000,Explorer,33F0175N,27,59,Platinum,White,Mojave Dusk/Onyx,U.S. Bank,60609,4044,739,36,12/31
+10000,Explorer,273719,27,93,Platinum,Black,Mojave Dusk/Onyx,U.S. Bank,60187,4446,749,42,12/31
+10000,Explorer,273643,27,111,Platinum,Black,Salt Crystal/Onyx,U.S. Bank,60287,4458,749,42,12/31
+10000,Explorer,273720,27,93,Platinum,White,Salt Crystal/Onyx,U.S. Bank,60598,4067,749,36,12/31
+10000,Explorer,33F0143N,27,55,Platinum,Black,Mojave Dusk/Onyx,U.S. Bank,60622,4486,759,42,12/31
+10000,Explorer,33F0146N,27,52,Platinum,White,Salt Crystal/Onyx,U.S. Bank,61051,4492,759,42,12/31
+10000,Explorer,33F0208N,27,50,Platinum,Black,,U.S. Bank,61215,4567,769,42,12/31
+10000,F-150,33F0258N,27,,STX,,,U.S. Bank,50255,3248,549,36,12/31
+10000,F-150,33F0270N,27,,STX,,,U.S. Bank,52455,3282,549,36,12/31
+10000,F-150,33F0227N,27,40,STX,Black,Stx 40 Con 40 Black,U.S. Bank,51491,3283,559,36,12/31
+10000,F-150,33F0170N,26,62,XLT,White,Black W/Medium Dark Slate,U.S. Bank,53999,3780,599,42,12/31
+10000,F-150,33F0193N,27,55,XLT,Gray,,U.S. Bank,60145,4202,689,42,12/31
+10000,F-150,33F0152N,27,70,XLT,Beige,Black,U.S. Bank,60203,4246,699,42,12/31
+10000,F-150,33F0147N,27,43,XLT,White,Black,U.S. Bank,61115,4237,699,42,12/31
+10000,F-150,33F0236N,27,34,XLT,Gray,Sport 40 Console 40 Black,U.S. Bank,61365,4283,709,42,12/31
+10000,F-250 Super Duty,33F0296N,27,,Lariat,,,U.S. Bank,81790,6541,1079,48,12/31
+10000,Maverick,263655,26,111,Lobo Standard,Gray,Black Onyx,U.S. Bank,35969,2525,369,36,12/31
+10000,Maverick,33F0196N,27,52,Lobo Standard,Green,,U.S. Bank,35565,2784,429,36,12/31
+10000,Maverick,33F0132N,26,48,Lobo High,Gray,Black Onyx,U.S. Bank,41543,3170,469,42,12/31
+10000,Maverick,33F0201N,27,51,XLT,White,,U.S. Bank,36375,3258,489,42,12/31
+10000,Maverick,33F0310N,27,,XLT,,,U.S. Bank,37500,3668,519,48,12/31
+10000,Maverick,33F0202N,27,51,Lariat,Blue,black,U.S. Bank,43675,4036,589,48,12/31
+10000,Mustang,263755,26,111,Dark Horse,Black,Black Onyx,Ally,140998,12635,2279,48,1/4
+10000,Ranger,33F0249N,26,,XL,,,U.S. Bank,39485,2920,409,42,12/31
+12000,Bronco,263442,26,294,Base,White,Dark Gray W/Black Onyx,Ford Credit,48669,3681,519,48,1/4
+12000,Bronco,263606,26,146,Big Bend,Black,Black Onyx,Ford Credit,52787,3858,559,48,1/4
+12000,Bronco,263519,26,129,Outer Banks,Red,Black Onyx,Ford Credit,63687,4761,729,48,1/4
+12000,Bronco,263609,26,129,Badlands,White,Black Onyx,Ford Credit,67684,5074,799,48,1/4
+12000,Bronco,263376,26,288,Badlands,Blue,Black Onyx,Ford Credit,68969,5161,809,48,1/4
+12000,Bronco,33F0309N,27,,Raptor,,,Ford Credit,87180,7581,1289,48,1/4
+12000,Bronco Sport,263330,26,303,Big Bend,Blue,Medium Lt Smoked Truffle,Ford Credit,31487,2424,339,36,1/4
+12000,Bronco Sport,263629,26,106,Big Bend,Gray,Medium Lt Smoked Truffle,Ford Credit,33540,2431,349,36,1/4
+12000,Bronco Sport,33F0101N,26,80,Big Bend,Black,Medium Lt Smoked Truffle,Ford Credit,33145,2920,369,48,1/4
+12000,Bronco Sport,263628,26,93,Big Bend,Gray,Medium Lt Smoked Truffle,Ford Credit,33698,2948,379,48,1/4
+12000,Bronco Sport,33F0109N,26,79,Big Bend,Gray,Medium Lt Smoked Truffle,Ford Credit,34040,3024,389,48,1/4
+12000,Bronco Sport,33F0073N,26,59,Big Bend,Gray,Medium Lt Smoked Truffle,Ford Credit,34415,2999,389,48,1/4
+12000,Bronco Sport,263630,26,93,Big Bend,Red,Medium Lt Smoked Truffle,Ford Credit,34887,2610,389,36,1/4
+12000,Bronco Sport,263691,26,90,Big Bend,Gray,Medium Lt Smoked Truffle,Ford Credit,34898,3079,399,48,1/4
+12000,Bronco Sport,263692,26,85,Big Bend,Gray,Medium Light Smoked Truffle,Ford Credit,35195,3064,399,48,1/4
+12000,Bronco Sport,33F0090N,26,59,Big Bend,Red,Medium Lt Smoked Truffle,Ford Credit,35280,3096,409,48,1/4
+12000,Bronco Sport,33F0131N,26,48,Big Bend,Black,Medium Lt Smoked Truffle,Ford Credit,35348,3094,409,48,1/4
+12000,Bronco Sport,263627,26,93,Big Bend,White,Ebony,Ford Credit,36148,3122,409,48,1/4
+12000,Bronco Sport,263626,26,107,Big Bend,Black,Ebony,Ford Credit,36398,3147,419,48,1/4
+12000,Bronco Sport,263694,26,90,Big Bend,White,Medium Light Smoked Truffle,Ford Credit,36598,3216,429,48,1/4
+12000,Bronco Sport,263575,26,154,Big Bend,Gray,Ebony,Ford Credit,37998,3260,439,48,1/4
+12000,Bronco Sport,263625,26,121,Heritage,Gray,Navy Pier,Ford Credit,37587,3298,449,48,1/4
+12000,Bronco Sport,263693,26,85,Big Bend,Black,Bronze Fire W/Brz Stitch,Ford Credit,37998,3304,449,48,1/4
+12000,Bronco Sport,263631,26,93,Outer Banks,Black,Ebony/Roast,Ford Credit,39348,3432,469,48,1/4
+12000,Bronco Sport,33F0011N,26,71,Outer Banks,Black,Platinum Blue,Ford Credit,40281,3539,489,48,1/4
+12000,Explorer,260162,26,105,ST-Line,Black,Onyx,Ford Credit,47387,2892,459,36,1/4
+12000,Explorer,263587,26,143,Active,Black,Dark Space Gray,Ford Credit,48987,3540,489,48,1/4
+12000,Explorer,263588,26,143,Active,White,Dark Space Gray,Ford Credit,49487,3574,499,48,1/4
+12000,Explorer,273638,27,93,Active,Gray,Ultra Dark Space Gray,Ford Credit,47198,3884,559,48,1/4
+12000,Explorer,33F0185N,27,56,Active,Red,,Ford Credit,47815,3944,569,48,1/4
+12000,Explorer,33F0120N,27,55,Active,Gray,Ultra Dark Space Gray,Ford Credit,47340,3956,579,48,1/4
+12000,Explorer,33F0292N,27,,Active,,,Ford Credit,47545,3980,579,48,1/4
+12000,Explorer,33F0186N,27,38,Active,Black,,Ford Credit,47865,3979,579,48,1/4
+12000,Explorer,273639,27,93,Active,White,Ultra Dark Space Gray,Ford Credit,47874,3978,579,48,1/4
+12000,Explorer,33F0127N,27,55,Active,Gray,Ultra Dark Space Gray,Ford Credit,47995,3999,589,48,1/4
+12000,Explorer,33F0238N,27,34,Active,Blue,Gray,Ford Credit,48435,4027,589,48,1/4
+12000,Explorer,33F0263N,27,,Active,,,Ford Credit,49603,4129,609,48,1/4
+12000,Explorer,33F0259N,27,,Active,,,Ford Credit,49708,4136,609,48,1/4
+12000,Explorer,33F0072N,27,69,ST-Line,Black,Onyx,Ford Credit,50746,4128,609,48,1/4
+12000,Explorer,273721,27,107,ST-Line,Black,Onyx,Ford Credit,50999,4170,619,48,1/4
+12000,Explorer,33F0134N,27,52,ST-Line,Gray,Onyx,Ford Credit,51335,4198,619,48,1/4
+12000,Explorer,33F0211N,27,48,ST-Line,Gray,,Ford Credit,51369,4180,619,48,1/4
+12000,Explorer,273647,27,111,ST-Line,White,Onyx,Ford Credit,51487,4185,619,48,1/4
+12000,Explorer,33F0079N,27,66,ST-Line,White,Onyx,Ford Credit,51511,4198,619,48,1/4
+12000,Explorer,33F0218N,27,43,ST-Line,Gray,,Ford Credit,51730,4196,619,48,1/4
+12000,Explorer,260177,26,139,Tremor,White,Onyx,Ford Credit,60287,4170,619,48,1/4
+12000,Explorer,263590,26,63,Tremor,White,Onyx,Ford Credit,60918,4188,619,48,1/4
+12000,Explorer,273723,27,90,ST-Line,White,Onyx,Ford Credit,51593,4230,629,48,1/4
+12000,Explorer,273646,27,111,ST-Line,Black,Onyx,Ford Credit,51628,4223,629,48,1/4
+12000,Explorer,273724,27,92,ST-Line,Gray,Onyx,Ford Credit,51708,4244,629,48,1/4
+12000,Explorer,273725,27,90,ST-Line,Red,Onyx,Ford Credit,51911,4230,629,48,1/4
+12000,Explorer,273645,27,111,ST-Line,Gray,Onyx,Ford Credit,51999,4248,629,48,1/4
+12000,Explorer,263471,26,281,ST,Gray,Onyx,Ford Credit,59687,4223,629,48,1/4
+12000,Explorer,273722,27,106,ST-Line,White,Onyx,Ford Credit,52288,4280,639,48,1/4
+12000,Explorer,263594,26,162,ST,Gray,Onyx,Ford Credit,60287,4305,649,48,1/4
+12000,Explorer,263476,26,286,ST,Blue,Onyx,Ford Credit,62387,4341,649,48,1/4
+12000,Explorer,33F0268N,27,,Active,,,Ford Credit,52140,4451,669,48,1/4
+12000,Explorer,260158,26,105,ST,Blue,Onyx,Ford Credit,61891,4433,669,48,1/4
+12000,Explorer,33F0230N,27,37,ST,Red,Onyx W/Red Stitching,Ford Credit,57640,4645,709,48,1/4
+12000,Explorer,273644,27,111,Tremor,White,Onyx W/Red Stitching,Ford Credit,60256,4720,729,48,1/4
+12000,Explorer,33F0002N,27,79,ST,White,Onyx,Ford Credit,61187,4843,749,48,1/4
+12000,Explorer,33F0001N,27,79,ST,Black,Onyx W/Red Stitching,Ford Credit,61321,4843,749,48,1/4
+12000,Explorer,33F0219N,27,42,ST,Gray,red,Ford Credit,61285,4888,759,48,1/4
+12000,Explorer,273712,27,79,ST,Black,Onyx,Ford Credit,61393,4881,759,48,1/4
+12000,Explorer,33F0049N,27,70,ST,White,Onyx,Ford Credit,61598,4881,759,48,1/4
+12000,Explorer,33F0088N,27,65,ST,White,Onyx W/Red Stitching,Ford Credit,61730,4907,759,48,1/4
+12000,Explorer,33F0087N,27,65,ST,Black,Onyx W/Red Stitching,Ford Credit,61778,4934,769,48,1/4
+12000,Explorer,33F0210N,27,48,ST,White,red,Ford Credit,62239,4954,769,48,1/4
+12000,Explorer,273640,27,90,ST,Black,Onyx,Ford Credit,62198,4995,779,48,1/4
+12000,Explorer,33F0216N,27,43,ST,Black,red,Ford Credit,62380,4987,779,48,1/4
+12000,F-150,33F0168N,26,63,XLT,White,Black,Ford Credit,57651,3323,569,36,1/4
+12000,F-150,260169,26,105,XLT,Black,Black,Ford Credit,59075,3350,569,36,1/4
+12000,F-150,33F0200N,26,51,XLT,Gray,,Ford Credit,60376,4178,619,48,1/4
+12000,F-150,33F0150N,26,45,XLT,Black,Black,Ford Credit,60527,4170,619,48,1/4
+12000,F-150,33F0179N,26,59,XLT,White,Black,Ford Credit,61095,4168,619,48,1/4
+12000,F-150,33F0198N,26,52,XLT,Gray,Black,Ford Credit,61465,4195,619,48,1/4
+12000,F-150,33F0167N,26,63,XLT,White,,Ford Credit,60590,4203,629,48,1/4
+12000,F-150,33F0059N,26,65,XLT,Red,Black,Ford Credit,61679,4203,629,48,1/4
+12000,F-150,33F0004N,26,80,XLT,Black,Black,Ford Credit,61901,4216,629,48,1/4
+12000,F-150,260186,26,122,XLT,Blue,Black,Ford Credit,63656,4236,629,48,1/4
+12000,F-150,33F0313N,26,,XLT,,,Ford Credit,63482,4313,649,48,1/4
+12000,F-150,260170,26,105,XLT,Gray,Black,Ford Credit,63701,4326,649,48,1/4
+12000,F-150,33F0228N,27,40,XLT,White,Sport 40 Console 40 Black,Ford Credit,54650,4395,659,48,1/4
+12000,F-150,260163,26,105,Lariat,Black,Black,Ford Credit,66269,4450,669,48,1/4
+12000,F-150,33F0245N,27,,XLT,,,Ford Credit,56260,4465,679,48,1/4
+12000,F-150,33F0068N,26,66,Lariat,Blue,Black/Gray,Ford Credit,66823,4502,679,48,1/4
+12000,F-150,263741,26,106,Lariat,Black,Black,Ford Credit,67565,4493,679,48,1/4
+12000,F-150,33F0190N,27,55,XLT,White,,Ford Credit,60615,4552,689,48,1/4
+12000,F-150,263771,26,79,Lariat,Black,Black,Ford Credit,67482,4516,689,48,1/4
+12000,F-150,33F0086N,26,73,Lariat,Blue,Black,Ford Credit,67889,4541,689,48,1/4
+12000,F-150,33F0063N,26,66,Lariat,Black,Black/Smoked Truffle,Ford Credit,67901,4539,689,48,1/4
+12000,F-150,263742,26,106,Lariat,Gray,Black,Ford Credit,68061,4550,689,48,1/4
+12000,F-150,263676,26,111,Lariat,Black,Black,Ford Credit,69269,4556,689,48,1/4
+12000,F-150,33F0207N,27,50,XLT,Blue,,Ford Credit,60645,4586,699,48,1/4
+12000,F-150,263744,26,106,Lariat,Black,Black,Ford Credit,69069,4599,699,48,1/4
+12000,F-150,263746,26,93,Lariat,Black,Black,Ford Credit,71569,3893,699,36,1/4
+12000,F-150,33F0314N,27,,XLT,,,Ford Credit,61110,4638,709,48,1/4
+12000,F-150,33F0142N,26,72,Lariat,Black,Black,Ford Credit,67305,4624,709,48,1/4
+12000,F-150,260167,26,105,Lariat,Red,Black,Ford Credit,67992,4623,709,48,1/4
+12000,F-150,260168,26,105,Lariat,Red,Black,Ford Credit,68269,4655,709,48,1/4
+12000,F-150,33F0226N,27,40,XLT,Black,Sport 40 Console 40 Black,Ford Credit,59515,4676,719,48,1/4
+12000,F-150,33F0244N,27,,XLT,,,Ford Credit,62014,4684,719,48,1/4
+12000,F-150,263675,26,93,Lariat,White,Black,Ford Credit,73169,4806,739,48,1/4
+12000,F-150,33F0191N,27,55,Tremor,Beige,,Ford Credit,61390,4844,749,48,1/4
+12000,F-150,33F0277N,27,,XLT,,,Ford Credit,62170,4847,749,48,1/4
+12000,F-150,33F0247N,26,,Lariat,,,Ford Credit,73102,4852,749,48,1/4
+12000,F-150,33F0271N,27,,XLT,,,Ford Credit,64455,4887,759,48,1/4
+12000,F-150,33F0257N,27,,XLT,,,Ford Credit,64695,4903,759,48,1/4
+12000,F-150,260146,26,105,Lariat,Red,Black,Ford Credit,74269,4927,769,48,1/4
+12000,F-150,260148,26,105,Lariat,Red,Black,Ford Credit,74569,4962,769,48,1/4
+12000,F-150,263729,26,106,Platinum,Gray,Gray,Ford Credit,75887,4960,769,48,1/4
+12000,F-150,263730,26,93,Platinum,Black,Black,Ford Credit,78123,5036,789,48,1/4
+12000,F-150,263394,26,269,Platinum,White,Gray,Ford Credit,78287,5101,799,48,1/4
+12000,F-150,263397,26,178,Platinum,Black,Gray,Ford Credit,77887,5181,819,48,1/4
+12000,F-150,33F0008N,26,70,Platinum,Black,Black,Ford Credit,78824,5214,819,48,1/4
+12000,F-150,263436,26,260,Platinum,Blue,Black,Ford Credit,78969,5236,829,48,1/4
+12000,F-150,33F0064N,26,70,Platinum,Gray,Black,Ford Credit,79099,5231,829,48,1/4
+12000,F-150,263438,26,174,Platinum,Gray,Gray,Ford Credit,79569,5262,829,48,1/4
+12000,F-150,263775,26,77,Platinum,Black,Black,Ford Credit,80676,5222,829,48,1/4
+12000,F-150,33F0172N,27,59,Lariat,Black,,Ford Credit,72895,5371,849,48,1/4
+12000,F-150,33F0184N,27,56,Lariat,Gray,,Ford Credit,73158,5333,849,48,1/4
+12000,F-150,33F0069N,26,65,Platinum,Black,Smoked Truffle,Ford Credit,85008,5436,869,48,1/4
+12000,F-150,33F0095N,26,43,Platinum,White,Smoked Truffle,Ford Credit,85489,5461,869,48,1/4
+12000,F-150,33F0294N,27,,XLT,,,Ford Credit,68690,5519,879,48,1/4
+12000,F-150,33F0085N,26,73,Platinum,White,Smoked Truffle,Ford Credit,85987,5492,879,48,1/4
+12000,F-150,33F0291N,27,,Tremor,,,Ford Credit,69820,5554,889,48,1/4
+12000,F-150,33F0255N,27,,Tremor,,,Ford Credit,73860,5551,889,48,1/4
+12000,F-150,33F0293N,27,,XLT,,,Ford Credit,71185,5685,919,48,1/4
+12000,F-150,33F0181N,27,58,Lariat,Blue,,Ford Credit,75225,5683,919,48,1/4
+12000,F-150,33F0243N,27,,King Ranch,,,Ford Credit,75760,5699,919,48,1/4
+12000,F-150,33F0256N,27,,Tremor,,,Ford Credit,78420,5829,939,48,1/4
+12000,F-150,33F0276N,27,,Lariat,,,Ford Credit,80310,6231,1019,48,1/4
+12000,F-150,33F0154N,27,48,Raptor,Green,Black,Ford Credit,80406,6326,1039,48,1/4
+12000,F-150,33F0158N,27,65,Raptor,Blue,Black,Ford Credit,83230,6663,1109,48,1/4
+12000,F-150,33F0278N,27,,Raptor,,,Ford Credit,85800,6905,1159,48,1/4
+12000,F-150,33F0153N,27,48,Raptor,Blue,Black,Ford Credit,91855,7106,1199,48,1/4
+12000,F-150,33F0157N,27,45,Raptor,Red,Black,Ford Credit,92700,7208,1219,48,1/4
+12000,F-150,33F0262N,27,,Raptor,,,Ford Credit,95290,7446,1259,48,1/4
+12000,F-150,33F0254N,27,,Raptor,,,Ford Credit,95390,7458,1259,48,1/4
+12000,Maverick,263652,26,111,XLT,Gray,Navy Pier/Aspen Gray,Ford Credit,33987,2567,379,36,1/4
+12000,Maverick,33F0149N,26,43,XL,Black,Black Onyx/Dark Slate,Ford Credit,32919,2982,389,48,1/4
+12000,Maverick,33F0144N,26,44,XL,White,Black Onyx/Dark Slate,Ford Credit,33236,3019,389,48,1/4
+12000,Maverick,33F0108N,26,79,XLT,Black,Navy Pier/Aspen Gray,Ford Credit,36919,3224,429,48,1/4
+12000,Maverick,263750,26,85,XLT,White,Navy Pier/Aspen Gray,Ford Credit,37269,3283,439,48,1/4
+12000,Maverick,263748,26,84,XLT,Red,Navy Pier/Aspen Gray,Ford Credit,37908,3331,449,48,1/4
+12000,Maverick,33F0107N,26,79,XLT,Red,Navy Pier/Aspen Gray,Ford Credit,38253,3362,459,48,1/4
+12000,Maverick,33F0082N,26,85,XLT,Gray,Black Onyx,Ford Credit,39278,3423,469,48,1/4
+12000,Maverick,33F0075N,26,86,XLT,White,Black Onyx,Ford Credit,39398,3437,469,48,1/4
+12000,Maverick,33F0074N,26,86,XLT,Black,Black Onyx,Ford Credit,39588,3441,479,48,1/4
+12000,Maverick,33F0195N,27,54,XLT,Blue,Blue,Ford Credit,37520,3590,499,48,1/4
+12000,Maverick,33F0137N,26,45,Lariat,Red,Smoked Truffle,Ford Credit,40997,3640,509,48,1/4
+12000,Maverick,33F0225N,27,37,XLT,Gray,Blue,Ford Credit,38740,3685,519,48,1/4
+12000,Maverick,33F0269N,26,,Lariat,,,Ford Credit,42542,3765,539,48,1/4
+12000,Maverick,263751,26,104,Lariat,Black,Black Onyx,Ford Credit,42900,3749,539,48,1/4
+12000,Maverick,33F0083N,26,85,Lariat,Gray,Black Onyx,Ford Credit,43191,3777,539,48,1/4
+12000,Maverick,33F0106N,26,43,Lariat,Gray,Black Onyx,Ford Credit,43298,3771,539,48,1/4
+12000,Maverick,263754,26,43,Lariat,Gray,Black Onyx,Ford Credit,43476,3785,539,48,1/4
+12000,Mustang,33F0189N,26,55,EcoBoost Premium,Gray,,Ford Credit,50998,4311,649,48,1/4
+12000,Mustang,33F0013N,26,70,EcoBoost Premium,Black,Black Onyx,Ford Credit,51398,4325,649,48,1/4
+12000,Mustang Mach-E,263529,26,189,Select,White,Black Onyx,Ford Credit,46022,4057,599,48,1/4
+12000,Mustang Mach-E,33F0177N,26,59,Select,Black,Black Onyx,Ford Credit,50598,4383,659,48,1/4
+12000,Mustang Mach-E,33F0161N,26,64,Select,Green,,Ford Credit,52720,4556,689,48,1/4
+12000,Mustang Mach-E,263843,26,111,Select,Black,Black Onyx,Ford Credit,53298,4582,699,48,1/4
+12000,Mustang Mach-E,263321,26,302,Premium,Black,Black Onyx,Ford Credit,54798,4587,699,48,1/4
+12000,Mustang Mach-E,263322,26,302,Premium,White,Black Onyx,Ford Credit,55908,4670,719,48,1/4
+12000,Ranger,33F0062N,26,69,XLT,Black,Ebony,Ford Credit,41199,3218,429,48,1/4
+12000,Ranger,33F0206N,26,50,XLT,Black,,Ford Credit,42484,3293,449,48,1/4
+12000,Ranger,33F0084N,26,63,XLT,Black,Ebony,Ford Credit,43199,3301,449,48,1/4
+12000,Ranger,33F0166N,26,45,XLT,White,,Ford Credit,43559,3359,459,48,1/4
+12000,Ranger,263648,26,93,XLT,Black,Ebony,Ford Credit,43987,3365,459,48,1/4
+12000,Ranger,263599,26,129,XLT,White,Ebony,Ford Credit,44969,3418,469,48,1/4
+12000,Ranger,263688,26,93,XLT,Gray,Ebony,Ford Credit,45169,3466,479,48,1/4
+12000,Ranger,33F0076N,26,59,XLT,White,Ebony,Ford Credit,45278,3485,479,48,1/4
+12000,Ranger,33F0248N,26,,XLT,,,Ford Credit,45669,3515,489,48,1/4
+12000,Ranger,33F0215N,26,43,XLT,Gray,,Ford Credit,45862,3489,489,48,1/4
+12000,Ranger,263649,26,80,XLT,White,Ebony,Ford Credit,47218,3563,499,48,1/4
+12000,Ranger,33F0117N,26,59,XLT,White,Ebony,Ford Credit,48698,3647,519,48,1/4
+12000,Ranger,33F0253N,26,,Lariat,,,Ford Credit,47890,3723,529,48,1/4
+12000,Ranger,33F0251N,26,,Lariat,,,Ford Credit,48465,3769,539,48,1/4
+12000,Ranger,33F0252N,26,,Lariat,,,Ford Credit,50906,3903,569,48,1/4
+12000,Ranger,33F0156N,26,45,Lariat,Black,Ebony,Ford Credit,51966,3989,579,48,1/4
+12000,Ranger,33F0235N,26,36,Lariat,Gray,Active-X Trimmed Ebony Interior Trim,Ford Credit,55492,4251,629,48,1/4
+12000,Ranger,33F0250N,26,,Lariat,,,Ford Credit,56029,4266,639,48,1/4

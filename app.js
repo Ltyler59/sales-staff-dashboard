@@ -23,6 +23,8 @@
   const blank = () => ({ m: '', y: '', b: '', g: '', e: '', p: '', o: [] });
   let S = blank(), optQuery = '', showAll = false;
   const CMP = new Set(), CMP_MAX = 4;   /* stock numbers ticked for the side-by-side comparison */
+  let STOP = new Set();   /* stock numbers on stop sale, from notes.csv */
+  const SC = () => window.salesScreens || null;
   let DB = null, ME = null, sent = '', sending = false;   /* the build last sent to the manager, so the button can say so */
 
   const bodyName = (m, b) => C.body[m + '|' + b] || b;
@@ -109,7 +111,7 @@
 
   const describe = (u) => [u.y, u.g, u.e ? engName(u.m, u.e) : '', u.p].filter(Boolean).join(' · ');
   function unitRow(u, extra, full) {
-    const li = el('li', 'unit'), s = el('span', 'stk', u.stock); s.append(el('span', 'pill ' + (u.st !== 'On lot' ? 'way' : u.lot === 'Overflow lot' ? 'ovf' : 'lot'), where(u)));
+    const li = el('li', 'unit'), s = el('span', 'stk', u.stock); s.append(el('span', 'pill ' + (u.st !== 'On lot' ? 'way' : u.lot === 'Overflow lot' ? 'ovf' : 'lot'), where(u))); if (STOP.has(u.stock)) s.append(el('span', 'pill stop', 'Stop sale'));
     li.append(s, el('span', 'msrp', u.msrp ? money(u.msrp) + ' MSRP' : ''), el('span', 'what', (S.b && !full ? '' : u.m + ' ' + bodyName(u.m, u.b) + ' · ') + describe(u)));
     if (extra) li.append(extra);
     if (u.k) { const lab = el('label', 'what'), cb = el('input'); cb.type = 'checkbox'; cb.id = (full ? 'lk-' : 'cmp-') + u.stock; cb.checked = CMP.has(u.stock); cb.disabled = !cb.checked && CMP.size >= CMP_MAX;
@@ -186,6 +188,11 @@
     const head = el('div', 'build-head'); head.append(el('h2', '', 'Side by side'));
     const clear = el('button', 'link', 'Clear comparison'); clear.type = 'button'; clear.addEventListener('click', () => { CMP.clear(); drawLookup(); drawBuild(); drawCompare(); }); head.append(clear); box.append(head);
     box.append(el('p', 'hint', 'Rows that differ are highlighted. Standard means Ford lists the package as standard on that trim; Added means it was ordered on top. A standard package is left off when a package ordered on top replaces it. Scarcity counts vehicles built exactly the same way at Ford dealers within 100 miles: 7 is the only one, 1 is very common.'));
+    const stopped = units.filter(u => STOP.has(u.stock)); if (stopped.length) box.append(el('p', 'banner bad', 'Stop sale: ' + stopped.map(u => u.stock).join(', ') + '. Do not sell or deliver ' + plural(stopped.length, 'this unit', 'these units') + ' until the stop sale is lifted. See the Inventory notes tab.'));
+    /* screens: each unit's centre display and gauge cluster, with a side note when a group or package makes them differ */
+    const scr = units.map(u => SC() ? SC().unit(u, bodyName(u.m, u.b)) : null), scrRows = [];
+    if (SC()) for (const k of ['center', 'cluster']) { if (!scr.some(x => x && (x[k].size || x[k].maybe.length))) continue; scrRows.push({ name: SC().names[k], vals: scr.map(x => x ? x[k].text : 'Not matched to a trim'), sec: 'Screens' });
+      const sizes = new Set(scr.filter(x => x && x[k].size).map(x => x[k].size)); if (sizes.size > 1) box.append(el('p', 'banner warn', SC().names[k] + ' is different: ' + units.map((u, i) => scr[i] && scr[i][k].size ? u.stock + ' has ' + SC().inch(scr[i][k].size) + (scr[i][k].why ? ' because of ' + scr[i][k].why : ' (standard on its trim)') : '').filter(Boolean).join('; ') + '.')); }
     const isAxle = (u, c) => { const i = info(u, c); return !!i && /axle/i.test(i.s || ''); }, isPkg = (i) => !!i && /package/i.test(i.gp || ''), isMech = (i) => !!i && /powertrain/i.test(i.gp || '');
     const drive = (u) => (bodyName(u.m, u.b).match(/\b(4x4|4x2|AWD|4WD|RWD|FWD)\b/i) || [''])[0].toUpperCase().replace('X', 'x');
     const basics = [['Status', u => u.st === 'On lot' ? 'On the lot' : u.stage === 'plant' ? 'Still being built' : 'On the way'], ['Where it is parked', u => u.st !== 'On lot' ? (u.stage === 'plant' ? 'Not here yet: still at the plant' : 'Not here yet: in transit') : u.lot === 'Main lot' ? 'Main lot' : u.lot === 'Overflow lot' ? 'Overflow lot' : u.lot === 'Off the lots' ? 'Showroom' : 'On lot'], ['MSRP', u => money(u.msrp)], ['How rare this build is', scarText], ['Year', u => u.y], ['Model', u => u.m], ['Body and trim', u => bodyName(u.m, u.b)], ['Equipment group', u => niceName(u, u.g, u.g)], ['Paint', u => u.p]];
@@ -208,11 +215,11 @@
     const stdNames = [...new Set(units.flatMap(liveStd))].filter(n => !opts.some(o => o.name === n)).sort();
     for (const n of stdNames) opts.push({ name: n, vals: units.map(u => liveStd(u).includes(n) ? 'Standard' : '—'), sec: 'Packages' });
     for (const o of opts) if (o.sec === 'Packages') o.vals = o.vals.map((v, k) => v === '—' && liveStd(units[k]).includes(o.name) ? 'Standard' : v);
-    const all = [...basics.map(r => ({ name: r[0], vals: units.map(r[1]), sec: 'The basics' })), ...mech.map(r => ({ name: r[0], vals: units.map(r[1]), sec: 'Mechanical' })).filter(r => r.vals.some(Boolean)), ...opts.filter(r => r.sec === 'Mechanical'), ...opts.filter(r => r.sec === 'Packages'), ...opts.filter(r => r.sec === 'Options')]; for (const r of all) r.diff = new Set(r.vals).size > 1;
+    const all = [...basics.map(r => ({ name: r[0], vals: units.map(r[1]), sec: 'The basics' })), ...mech.map(r => ({ name: r[0], vals: units.map(r[1]), sec: 'Mechanical' })).filter(r => r.vals.some(Boolean)), ...opts.filter(r => r.sec === 'Mechanical'), ...scrRows, ...opts.filter(r => r.sec === 'Packages'), ...opts.filter(r => r.sec === 'Options')]; for (const r of all) r.diff = new Set(r.vals).size > 1;
     const nd = all.filter(r => r.diff).length, lab = el('label', 'hint'), cb = el('input'); cb.type = 'checkbox'; cb.id = 'cmpDiff'; cb.checked = onlyDiff;
     cb.addEventListener('change', () => { onlyDiff = cb.checked; drawCompare(); }); lab.append(cb, document.createTextNode(' Show only what is different (' + nd + ' ' + plural(nd, 'thing', 'things') + ')')); box.append(lab);
     const wrap = el('div', 'tablebox'), t = el('table', 'cmp'), th = el('tr'); th.append(el('th', '', ''));
-    for (const u of units) { const h = el('th', '', u.stock); const x = el('button', 'link', 'Remove'); x.type = 'button'; x.addEventListener('click', () => { CMP.delete(u.stock); drawLookup(); drawBuild(); drawCompare(); }); h.append(document.createElement('br'), x); th.append(h); }
+    for (const u of units) { const h = el('th', '', u.stock); if (STOP.has(u.stock)) h.append(el('span', 'pill stop', 'Stop sale')); const x = el('button', 'link', 'Remove'); x.type = 'button'; x.addEventListener('click', () => { CMP.delete(u.stock); drawLookup(); drawBuild(); drawCompare(); }); h.append(document.createElement('br'), x); th.append(h); }
     const thead = el('thead'); thead.append(th); const tb = el('tbody'); let sec = '';
     for (const r of all) { if (onlyDiff && !r.diff) continue;
       if (r.sec !== sec) { sec = r.sec; const g = el('tr', 'grp'), c = el('td', '', sec); c.colSpan = units.length + 1; g.append(c); tb.append(g); }
@@ -261,7 +268,8 @@
   function draw() { drawSteps(); drawLookup(); drawBuild(); drawCompare(); try { window.claude?.hot?.snapshot(() => ({ S, optQuery })); } catch { } }
 
   function start(saved) {
-    Promise.all([fetch('units.csv').then(r => r.text()), fetch('pool.csv').then(r => r.text()), fetch('catalog.json').then(r => r.json()), fetch('details.json').then(r => r.json()).catch(() => ({ items: {}, texts: [] }))]).then(([u, p, c, dt]) => { D = dt && dt.items ? dt : D;
+    Promise.all([fetch('units.csv').then(r => r.text()), fetch('pool.csv').then(r => r.text()), fetch('catalog.json').then(r => r.json()), fetch('details.json').then(r => r.json()).catch(() => ({ items: {}, texts: [] })), fetch('notes.csv').then(r => r.ok ? r.text() : '').catch(() => ''), SC() ? SC().ready : null]).then(([u, p, c, dt, nt]) => { D = dt && dt.items ? dt : D;
+      try { STOP = new Set((nt ? csv(nt) : []).filter(r => r.Type === 'Stop' && r.Stock).map(r => r.Stock)); } catch { STOP = new Set(); }
       const prep = (r) => ({ ...r, k: r.k === undefined ? 1 : +r.k, cnt: +r.cnt || 0, sc: +r.sc || 0, O: new Set(r.o ? r.o.split('|') : []) });
       U = csv(u).map(prep); P = csv(p).map(prep); C = c;
       if (saved && saved.S && saved.S.m && U.concat(P).some(x => x.m === saved.S.m)) { S = { ...blank(), ...saved.S, o: [...(saved.S.o || [])] }; optQuery = saved.optQuery || ''; }

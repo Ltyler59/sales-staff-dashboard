@@ -91,6 +91,10 @@
       for (const label of (DATA.specs ? DATA.specs.rows : [])) { const vals = sides.map(s => { const sp = DATA.specs.models[s.m]; return (sp && sp.v[label]) || ''; }); if (!vals.some(Boolean)) continue; const tr = el('tr'); tr.append(el('th', '', label)); for (const v of vals) tr.append(el('td', v ? '' : 'no', v || 'Not in Ford’s sheet')); tb.append(tr); }
       c.append(wrap); pg.append(c); }
 
+    if (window.salesScreens) { const SCR = window.salesScreens, recs = sides.map(s => SCR.trim(s.m, s.y, s.t)), rows = ['center', 'cluster'].map(k => [SCR.names[k], recs.map(r => SCR.line(r, k)), recs.map(r => r && r[k].base)]).filter(r => r[1].some(Boolean));
+      if (rows.length) { const c = el('div', 'card'); c.append(el('h2', '', 'Screens'), el('p', 'hint', 'The size each trim starts with, then the equipment group or package that changes it. Only sizes Ford states are shown.'));
+        const { wrap, tb } = table(heads); for (const [label, vals, bases] of rows) { const tr = el('tr', bases[0] !== bases[1] ? 'diff' : ''); tr.append(el('th', '', label)); for (const v of vals) tr.append(el('td', v ? '' : 'no', v || 'Ford lists no size for this trim')); tb.append(tr); } c.append(wrap); pg.append(c); } }
+
     { const c = el('div', 'card'); c.append(el('h2', '', 'Engine, transmission and drive'), el('p', 'hint', 'What Ford lists for each trim: standard, or available at the price shown. Horsepower and torque are from Ford’s engine description.'));
       const { wrap, tb } = table(heads);
       for (const [label, sub] of [['Engines', 'Engine'], ['Transmission', 'Transmission'], ['Drive', 'Drive'], ['Axle', 'Axle']]) { const tds = sides.map(s => cellPower(s, sub)); if (tds.every(t => t.className === 'no')) continue; const tr = el('tr'); tr.append(el('th', '', label)); tr.append(...tds); tb.append(tr); }
@@ -106,7 +110,7 @@
   window.salesCompare = () => { const pg = document.getElementById('cmpm'); if (!pg || state) return; state = 'loading';
     const note = el('div', 'card'); note.append(el('p', 'hint', 'Loading Ford’s data…')); pg.append(note);
     const text = (f) => fetch(f).then(r => { if (!r.ok) throw new Error(f); return r.text(); });
-    Promise.all([text('pkg_build.csv'), text('pkg_build_desc.csv'), fetch('specs.json').then(r => r.ok ? r.json() : null).catch(() => null)])
+    Promise.all([text('pkg_build.csv'), text('pkg_build_desc.csv'), fetch('specs.json').then(r => r.ok ? r.json() : null).catch(() => null), window.salesScreens ? window.salesScreens.ready : null])
       .then(([b, d, sp]) => { DATA.build = csv(b); DATA.desc = new Map(csv(d).map(r => [r.D, r.Text])); DATA.specs = sp; state = 'ready'; draw(); })
       .catch(() => { state = ''; note.replaceChildren(el('p', 'hint', 'Ford’s data could not be loaded. Switch tabs and come back to try again.')); });
   };
